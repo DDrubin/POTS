@@ -1,0 +1,29 @@
+﻿#POTS Mangekyo Sharingan Events
+l_english:
+ MangekyoEvents.001.t:0 "Mangekyō Sharingan: Amaterasu"
+MangekyoEvents.001.d:0 "Through the Mangekyō Sharingan, you gain the ability to manifest Amaterasu - the black flames that burn as hot as the sun itself. These inextinguishable flames will consume any target until they are completely destroyed."
+MangekyoEvents.001.o:0 "Master Amaterasu"
+
+MangekyoEvents.002.t:0 "Mangekyō Sharingan: Kotoamatsukami"
+MangekyoEvents.002.d:0 "Your Mangekyō Sharingan awakens Kotoamatsukami, the most powerful genjutsu. With this ability, you can manipulate others' thoughts and actions without their awareness, making them believe their actions are their own will."
+MangekykyoEvents.002.o:0 "Master Kotoamatsukami"
+
+MangekyoEvents.003.t:0 "Mangekyō Sharingan: Tsukuyomi"
+MangekyoEvents.003.d:0 "The Mangekyō Sharingan grants you Tsukuyomi, a powerful genjutsu that traps victims in an illusionary world where you control time, space, and reality itself. What feels like days of torture occurs in mere moments in the real world."
+MangekyoEvents.003.o:0 "Master Tsukuyomi"
+
+MangekyoEvents.004.t:0 "Awakening the Mangekyō Sharingan"
+MangekyoEvents.004.d:0 "To awaken the Mangekyō Sharingan, one must experience profound emotional trauma, typically the loss of someone deeply cherished. This painful process transforms the Sharingan, granting it new, powerful abilities at the cost of one's vision over time."
+MangekyoEvents.004.o:0 "Awaken the Mangekyō Sharingan"
+MangekyoEvents.004.a:0 "I cannot bear this pain..."
+
+MangekyoEvents.005.t:0 "The Price of Power: Eternal Darkness"
+MangekyoEvents.005.d:0 "The repeated use of the Mangekyō Sharingan has exacted its terrible toll. Your vision fades with each use, and now darkness has claimed your sight completely. The power you gained has cost you the very vision you prized above all else."
+MangekyoEvents.005.a:0 "As darkness consumes me..."
+
+sharingan_level.4.t:0 "Eternal Mangekyō Sharingan"
+sharingan_level.4.d:0 "By transplanting the eyes of a close blood relative who also possesses the Mangekyō Sharingan, you can achieve the Eternal Mangekyō Sharingan. This perfected form grants all the power without the gradual loss of vision, merging two pairs of eyes into one eternal vision."
+sharingan_level.4.a:0 "Obtain Eternal Mangekyō Sharingan"
+
+obtain_eternal_light_interaction:0 "Obtain Eternal Mangekyō Sharingan"
+obtain_eternal_light_interaction_desc:0 "Undergo the forbidden eye transplant ritual to achieve the Eternal Mangekyō Sharingan and prevent further vision deterioration"

@@ -1,0 +1,697 @@
+﻿dissabilities_gain_probability = {
+
+	random = {
+		chance = $CHANCE_OF_DISABILLITY$
+
+		if = {
+			limit = { 
+					NOT = { 
+						AND = {
+							has_trait = maimed 
+							has_trait = one_eyed
+							has_trait = one_legged
+							has_trait = disfigured
+							has_trait = infirm
+							has_trait = incapable
+							has_trait = scarred
+							has_trait = blind
+							has_trait = near_death
+						}
+					}
+
+					has_trait = wounded_3
+				
+			}
+
+			remove_trait = wounded_3
+
+			random_list = {
+					10 = {
+						trigger = { NOT = { has_trait = maimed } }
+					   	add_trait = maimed
+					}
+					
+				  	10 = {
+				  		trigger = { NOT = { has_trait = one_eyed } }
+				    	add_trait = one_eyed
+				  	}
+
+				  	10 = {
+				  		trigger = { NOT = { has_trait = one_legged } }
+						add_trait = one_legged
+					}
+
+					10 = {
+						trigger = { NOT = { has_trait = disfigured } }
+				    	add_trait = disfigured
+				  	}
+
+				  	10 = {
+				  		trigger = { NOT = { has_trait = infirm } }
+				    	add_trait = infirm
+				  	}
+
+				  	10 = {
+				  		trigger = { NOT = { has_trait = incapable } }
+						add_trait = incapable
+					}
+
+					10 = {
+						trigger = { NOT = { has_trait = scarred } }
+				    	add_trait = scarred
+				  	}
+
+				  	10 = {
+				  		trigger = { NOT = { has_trait = blind } }
+				    	add_trait = blind
+				  	}
+
+				  	10 = {
+				  		trigger = { NOT = { has_trait = near_death } }
+						add_trait = near_death
+					}
+
+					10 = {
+						
+					}
+			}
+			
+		}
+		
+		else_if = {
+			limit = { 
+				NOT = { 
+					OR = {
+						has_trait = wounded_1 
+						has_trait = wounded_3
+					}
+				}
+
+				has_trait = wounded_2
+			}
+			remove_trait = wounded_2
+			add_trait = wounded_3
+		}
+
+		else_if = {
+			limit = { 
+				NOT = { 
+					OR = {
+						has_trait = wounded_2 
+						has_trait = wounded_3
+					}
+				}
+
+				has_trait = wounded_1
+			}
+			remove_trait = wounded_1
+			add_trait = wounded_2
+		}
+
+		else_if = {
+			limit = { 
+				NOT = { 
+					OR = {
+						has_trait = wounded_1
+						has_trait = wounded_2 
+						has_trait = wounded_3
+					}
+				}
+			}
+			add_trait = wounded_1
+		}
+
+		
+		
+	}
+}
+
+yin_yan_gain_probability = {
+
+	random = {
+		chance = $CHANCE_OF_YINYAN$
+
+		if = {
+			limit = { 
+					OR = { 
+						has_trait = Spirit_Magic
+						has_trait = Yamanaka_Bloodline
+						has_trait = Kurama_Bloodline
+						has_trait = Tsuchigumo_Bloodline
+						has_trait = Yurushi_Bloodline
+						has_trait = Hirameki_Bloodline
+						has_trait = Yu_Bloodline
+						has_trait = uchiha
+						has_trait = sharingan_tomoe_1
+						has_trait = sharingan_tomoe_2
+						has_trait = sharingan_tomoe_3
+					}
+
+					NOT = {
+						has_trait = yin_yangrelease
+					}
+			}
+
+			random_list = {
+					10 = {
+						add_trait = yinrelease
+					}
+					
+				  	10 = {
+				  		
+				  	}
+
+				  	10 = {
+				  		
+					}
+
+					10 = {
+						
+				  	}
+
+				  	10 = {
+				  		
+				  	}
+
+				  	10 = {
+				  		
+					}
+
+					10 = {
+						
+				  	}
+
+				  	10 = {
+				  		
+				  	}
+
+				  	10 = {
+				  		
+					}
+
+					10 = {
+						
+					}
+			}
+		}
+		
+		else_if = {
+			limit = { 
+				OR = {
+					has_trait = akimichi 
+					has_trait = Inuzuka_Bloodline
+					has_trait = Hozuki_Bloodline
+					has_trait = Hoshigaki_Bloodline
+					has_trait = Daimon_Bloodline
+					has_trait = byakugan
+					has_trait = hyuga
+					has_trait = hyuga
+					has_trait = medical_nin
+					AND = {
+						OR = {
+							has_trait = one_tail
+							has_trait = two_tail
+							has_trait = three_tail
+							has_trait = four_tail
+							has_trait = five_tail
+							has_trait = six_tail
+							has_trait = seven_tail
+							has_trait = eight_tail
+							has_trait = nine_tail
+						}
+						NOT = {
+							OR = {
+								has_trait = ten_tail
+								has_trait = yin_yangrelease
+							}
+						}
+					}
+				}
+
+				NOT = {
+					has_trait = yin_yangrelease
+				}
+			}
+			random_list = {
+					10 = {
+						add_trait = yangrelease
+					}
+					
+				  	10 = {
+				  		
+				  	}
+
+				  	10 = {
+				  		
+					}
+
+					10 = {
+						
+				  	}
+
+				  	10 = {
+				  		
+				  	}
+
+				  	10 = {
+				  		
+					}
+
+					10 = {
+						
+				  	}
+
+				  	10 = {
+				  		
+				  	}
+
+				  	10 = {
+				  		
+					}
+
+					10 = {
+						
+					}
+			}
+		}
+
+		else_if = {
+			limit = { 
+				OR = {
+					has_trait = Kaguja_Bloodline 
+					has_trait = otsusuki
+					has_trait = tenseigan
+					has_trait = sharingan_tomoe_4
+					has_trait = eternalsharingan
+					has_trait = rinnegan
+					has_trait = rinnesharingan
+				}
+			}
+			random_list = {
+					2 = {
+						remove_trait = yinrelease
+						remove_trait = yangrelease
+						add_trait = yin_yangrelease
+					}
+					
+				  	10 = {
+				  		
+				  	}
+
+				  	10 = {
+				  		
+					}
+
+					10 = {
+						
+				  	}
+
+				  	10 = {
+				  		
+				  	}
+
+				  	10 = {
+				  		
+					}
+
+					10 = {
+						
+				  	}
+
+				  	10 = {
+				  		
+				  	}
+
+				  	10 = {
+				  		
+					}
+
+					10 = {
+						
+					}
+
+					8 = {
+						
+					}
+			}
+		}	
+	}
+}
+
+check_for_eye_training = {
+	
+	if = {
+			limit = { 
+					OR = {
+						has_character_modifier = training_eyes_level_1
+						has_character_modifier = training_eyes_level_2 
+						has_character_modifier = training_eyes_level_3
+						has_character_modifier = training_eyes_level_4
+						has_character_modifier = training_eyes_level_5 
+						has_character_modifier = training_eyes_level_6
+						has_character_modifier = training_eyes_level_7
+						has_character_modifier = training_eyes_level_8 
+						has_character_modifier = training_eyes_level_9
+						has_character_modifier = training_eyes_level_10
+					}
+			}
+
+			add_character_modifier = training_eyes_level_1
+			add_character_modifier = training_eyes_level_2
+			add_character_modifier = training_eyes_level_3
+			add_character_modifier = training_eyes_level_4
+			add_character_modifier = training_eyes_level_5
+			add_character_modifier = training_eyes_level_6
+			add_character_modifier = training_eyes_level_7
+			add_character_modifier = training_eyes_level_8
+			add_character_modifier = training_eyes_level_9
+			add_character_modifier = training_eyes_level_10
+			add_character_modifier = is_training_eyes
+
+			remove_character_modifier = training_eyes_level_1
+			remove_character_modifier = training_eyes_level_2
+			remove_character_modifier = training_eyes_level_3
+			remove_character_modifier = training_eyes_level_4
+			remove_character_modifier = training_eyes_level_5
+			remove_character_modifier = training_eyes_level_6
+			remove_character_modifier = training_eyes_level_7
+			remove_character_modifier = training_eyes_level_8
+			remove_character_modifier = training_eyes_level_9
+			remove_character_modifier = training_eyes_level_10
+			remove_character_modifier = is_training_eyes
+		}
+
+}
+
+training_logic_effect = {
+
+			if = {
+				limit = { has_trait = sharingan_tomoe_1 }
+				random = {
+					chance = 10
+					sharingan_tomoe_1_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = sharingan_tomoe_2 }
+				random = {
+					chance = 10
+					sharingan_tomoe_2_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = sharingan_tomoe_3 }
+				random = {
+					chance = 10
+					sharingan_tomoe_3_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = sharingan_tomoe_4 }
+				random = {
+					chance = 10
+					sharingan_tomoe_4_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = sharingan_tomoe_4 }
+				random = {
+					chance = 10
+					sharingan_tomoe_4_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = sharingan_tomoe_4 }
+				random = {
+					chance = 10
+					sharingan_tomoe_4_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = sharingan_tomoe_4 }
+				random = {
+					chance = 10
+					sharingan_tomoe_4_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = eternalsharingan }
+				random = {
+					chance = 10
+					eternalsharingan_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = rinnegan }
+				random = {
+					chance = 10
+					rinnegan_firts_second_path_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+				random = {
+					chance = 10
+					rinnegan_third_fourth_path_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+				random = {
+					chance = 10
+					rinnegan_fifth_sixth_path_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = rinnesharingan }
+				random = {
+					chance = 10
+					rinnesharingan_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+				random = {
+					chance = 10
+					rinnesharingan_firts_second_path_track_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+				random = {
+					chance = 10
+					rinnesharingan_third_fourth_path_track_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+				random = {
+					chance = 10
+					rinnesharingan_fifth_sixth_path_track_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = byakugan }
+				random = {
+					chance = 10
+					byakugan_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = tenseigan }
+				random = {
+					chance = 10
+					tenseigan_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = forbiddeneyes }
+				random = {
+					chance = 10
+					forbiddeneyes_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = jogan }
+				random = {
+					chance = 10
+					jogan_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = bones_and_joints }
+				random = {
+					chance = 10
+					bones_and_joints_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = muscles_and_speed }
+				random = {
+					chance = 10
+					muscles_and_speed_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = internal_organs_and_chakras }
+				random = {
+					chance = 10
+					internal_organs_and_chakras_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = reflexes_and_nervous_system }
+				random = {
+					chance = 10
+					reflexes_and_nervous_system_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = final_stage_of_physical_development }
+				random = {
+					chance = 10
+					final_stage_of_physical_development_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = vitality_and_regeneration }
+				random = {
+					chance = 10
+					vitality_and_regeneration_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = wooden_style }
+				random = {
+					chance = 10
+					wooden_style_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = chakra_and_elemental_balance }
+				random = {
+					chance = 10
+					chakra_and_elemental_balance_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = physical_strength }
+				random = {
+					chance = 10
+					physical_strength_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = natural_connection }
+				random = {
+					chance = 10
+					natural_connection_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+
+			if = {
+				limit = { has_trait = legacy_of_asura }
+				random = {
+					chance = 10
+					legacy_of_asura_xp_effect = {
+						MIN = $MIN_VALUE$
+						MAX = $MAX_VALUE$
+					}
+				}
+			}
+}

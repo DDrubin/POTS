@@ -1,0 +1,33 @@
+﻿#Rinnegan Event Localization
+l_english:
+ #Rinnegan Event 1
+ RinneganEvents.001.t: "The Path to Godhood"
+RinneganEvents.001.d: "My journey as a shinobi has been one of relentless pursuit, yet now I face the greatest challenge. Even with all I've accomplished, true power remains just beyond my grasp. The legends speak of the Rinnegan—eyes that rival the gods themselves. But the path to awakening them demands more than mere training; it requires transcending mortal limits through the fusion of Indra and Asura's chakra, a feat that has eluded every Uchiha and Senju before me. The strain on my body is immense, my health falters with each failed attempt, but surrender is not an option. The Sage's eyes must be mine."
+RinneganEvents.001.a: "Continue the research for the Rinnegan"
+RinneganEvents.001.b: "Continue the research for the Rinnegan"
+RinneganEvents.001.c: "Continue the research for the Rinnegan"
+RinneganEvents.001.e: "The experiment failed, but I will recover and try again"
+
+RinneganEvents.002.t: "Eyes of the Sage"
+RinneganEvents.002.d: "After untold sacrifice and perseverance, I have achieved the impossible. The Rinnegan—the very eyes wielded by the Sage of the Six Paths—now rest within me. The toll on my body was nearly fatal, but the power flowing through me erases all memory of pain. With these eyes, I see the world as it truly is: a realm of endless possibilities, waiting to be reshaped. The limitations of mortals no longer bind me; I stand on the threshold of godhood."
+RinneganEvents.002.a: "Awaken the Rinnegan"
+
+RinneganEvents.003.t: "Sealing the Bijū"
+RinneganEvents.003.d: "With the power of the Rinnegan, I can now extract the Tailed Beasts from their jinchūriki and seal them for my purposes. Each beast is a fragment of the Ten-Tails' power, and together they will pave the way to ultimate control over this world."
+RinneganEvents.003.a: "Extract and seal Shukaku"
+RinneganEvents.003.b: "Extract and seal Matatabi"
+RinneganEvents.003.c: "Extract and seal Isobu"
+RinneganEvents.003.e: "Extract and seal Son Gokū"
+RinneganEvents.003.f: "Extract and seal Kokuō"
+RinneganEvents.003.g: "Extract and seal Saiken"
+RinneganEvents.003.h: "Extract and seal Chōmei"
+RinneganEvents.003.i: "Extract and seal Gyūki"
+RinneganEvents.003.j: "Extract and seal Kurama"
+
+RinneganEvents.004.t: "Revival of the Ten-Tails"
+RinneganEvents.004.d: "All nine Bijū are now within my grasp. Their combined power will resurrect the Ten-Tails, the divine tree that once connected this world to the heavens. With its power, I will transcend humanity and become a god, reshaping reality itself."
+RinneganEvents.004.a: "Become the Jinchūriki of the Ten-Tails!"
+
+RinneganEvents.005.t: "The Rinne Sharingan"
+RinneganEvents.005.d: "As the vessel of the Ten-Tails and bearer of the Rinnegan, I stand at the precipice of ultimate power. The final evolution of ocular ability awaits—the Rinne Sharingan, the eye of the heavens themselves. With it, I will cast the Infinite Tsukuyomi and bring eternal peace to this fractured world."
+RinneganEvents.005.a: "Awaken the Rinne Sharingan!"

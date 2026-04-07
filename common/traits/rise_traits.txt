@@ -1,0 +1,701 @@
+﻿hyuga = {
+	category = health
+	opposites = {
+		uchiha
+		forbiddengene
+		Kaguja_Bloodline
+		aburame
+		Guren_Bloodline
+		Yamanaka_Bloodline
+		Hozuki_Bloodline
+		Ryudoin_Bloodline
+		Terumi_Bloodline
+		
+		Kurotsuchi_Bloodline
+	}
+
+	index = 2011
+	fame = yes	
+	good = yes	
+	
+	inherit_chance = 1000	
+	opposite_opinion = -50
+	genetic = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 100
+
+}
+
+uchiha = {
+	opposites = {
+		hyuga
+		forbiddengene
+		Kaguja_Bloodline
+		aburame
+		Guren_Bloodline
+		Yamanaka_Bloodline
+		Hozuki_Bloodline
+		Ryudoin_Bloodline
+		Terumi_Bloodline
+		Kurotsuchi_Bloodline
+	}
+
+	good = yes
+	index = 2000
+	name = uchiha
+	fame = yes
+	opposite_opinion = -50
+	inherit_chance = 1000
+	genetic = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 100
+
+}
+
+aburame = {
+	icon = "aburame.dds"
+	opposites = {
+		uchiha
+		forbiddengene
+		Kaguja_Bloodline
+		Guren_Bloodline
+		Yamanaka_Bloodline
+		Hozuki_Bloodline
+		Ryudoin_Bloodline
+		Terumi_Bloodline
+		
+		Kurotsuchi_Bloodline
+	}
+
+	shown_in_ruler_designer = yes
+	good = yes
+	fame = yes
+	inherit_chance = 1000
+	genetic = yes
+	ruler_designer_cost = 100
+}
+
+akimichi = {
+
+	icon = "akimichi.dds"
+	shown_in_ruler_designer = yes
+	good = yes
+	fame = yes
+	positive_random_genetic_chance = 0.1
+	inherit_chance = 1000
+	genetic = yes
+	ruler_designer_cost = 100
+}
+
+ninja_rank_1 = {
+	good = yes
+	monthly_dynasty_prestige = 0.1
+	ruler_designer_cost = 10
+	inherit_chance = 0
+}
+
+ninja_rank_2 = {
+	good = yes
+	monthly_dynasty_prestige = 0.2
+	ruler_designer_cost = 15
+	inherit_chance = 0	
+}
+
+ninja_rank_3 = {
+	diplomacy = 1
+	martial = 1
+	good = yes
+	prowess = 1
+	ruler_designer_cost = 20
+	monthly_dynasty_prestige = 0.3
+	inherit_chance = 0
+}
+
+
+
+ninja_rank_4 = {
+	name = "Jonin Commander"
+
+	diplomacy = 2
+	martial = 1
+	learning = 1
+	prowess = 1
+	health = 0.1
+	good = yes
+	ruler_designer_cost = 25
+	monthly_dynasty_prestige = 0.5
+	inherit_chance = 0
+	no_prowess_loss_from_age = yes
+}
+
+ninja_rank_5 = {
+	index = 711
+	diplomacy = 4
+	martial = 2
+	stewardship = -1
+	learning = 2
+	prowess = 2
+	health = 0.1
+	good = yes
+	ruler_designer_cost = 50
+	monthly_dynasty_prestige = 1
+	inherit_chance = 0
+}
+
+sharingan_tomoe_1 = {
+	icon = "onetomoe.dds"
+
+	same_opinion = 5
+	general_opinion = -4
+	prowess = 1 
+	good = yes
+	physical = yes
+	ruler_designer_cost = 20
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = sharingan_tomoe_1 }
+						has_trait_xp = {
+							trait = sharingan_tomoe_1
+							track = sharingan_tomoe_1_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = sharingan_tomoe_1 }
+					}
+				}
+				desc = trait_sharingan_tomoe_1
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = sharingan_tomoe_1
+					OR = {
+						has_trait_xp = {
+							trait = sharingan_tomoe_1
+							track = sharingan_tomoe_1_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_1_level_3
+			}
+			desc = trait_sharingan_tomoe_1_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_sharingan_tomoe_1_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = sharingan_tomoe_1 }
+						has_trait_xp = {
+							trait = sharingan_tomoe_1
+							track = sharingan_tomoe_1_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_1_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = sharingan_tomoe_1
+					OR = {
+						has_trait_xp = {
+							trait = sharingan_tomoe_1
+							track = sharingan_tomoe_1_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_1_desc_level_3
+			}
+			desc = trait_sharingan_tomoe_1_desc_level_2
+		}
+	}
+
+	tracks = {
+		sharingan_tomoe_1_track = {
+			trait_second_level = {
+				prowess = 1
+			}
+			trait_third_level = {
+				prowess = 1
+			}		
+		}	
+	}	
+}
+
+sharingan_tomoe_2 = {
+	icon = "twotomoe.dds"
+
+	same_opinion = 5
+	general_opinion = -2
+
+	prowess = 1 
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 30
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = sharingan_tomoe_2 }
+						has_trait_xp = {
+							trait = sharingan_tomoe_2
+							track = sharingan_tomoe_2_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = sharingan_tomoe_2 }
+					}
+				}
+				desc = trait_sharingan_tomoe_2
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = sharingan_tomoe_2
+					OR = {
+						has_trait_xp = {
+							trait = sharingan_tomoe_2
+							track = sharingan_tomoe_2_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_2_level_3
+			}
+			desc = trait_sharingan_tomoe_2_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_sharingan_tomoe_2_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = sharingan_tomoe_2 }
+						has_trait_xp = {
+							trait = sharingan_tomoe_2
+							track = sharingan_tomoe_2_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_2_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = sharingan_tomoe_2
+					OR = {
+						has_trait_xp = {
+							trait = sharingan_tomoe_2
+							track = sharingan_tomoe_2_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_2_desc_level_3
+			}
+			desc = trait_sharingan_tomoe_2_desc_level_2
+		}
+	}
+
+	tracks = {
+		sharingan_tomoe_2_track = {
+			trait_second_level = {
+				prowess = 1
+			}
+			trait_third_level = {
+				prowess = 1
+			}		
+		}	
+	}	
+}
+
+sharingan_tomoe_3 = {
+	icon = "threetomoe.dds"
+
+	same_opinion = 5
+	general_opinion = -2
+	prowess = 1 
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 40
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = sharingan_tomoe_3 }
+						has_trait_xp = {
+							trait = sharingan_tomoe_3
+							track = sharingan_tomoe_3_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = sharingan_tomoe_3 }
+					}
+				}
+				desc = trait_sharingan_tomoe_3
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = sharingan_tomoe_3
+					OR = {
+						has_trait_xp = {
+							trait = sharingan_tomoe_3
+							track = sharingan_tomoe_3_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_3_level_3
+			}
+			desc = trait_sharingan_tomoe_3_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_sharingan_tomoe_3_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = sharingan_tomoe_3 }
+						has_trait_xp = {
+							trait = sharingan_tomoe_3
+							track = sharingan_tomoe_3_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_3_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = sharingan_tomoe_3
+					OR = {
+						has_trait_xp = {
+							trait = sharingan_tomoe_3
+							track = sharingan_tomoe_3_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_3_desc_level_3
+			}
+			desc = trait_sharingan_tomoe_3_desc_level_2
+		}
+	}
+
+	tracks = {
+		sharingan_tomoe_3_track = {
+			trait_second_level = {
+				prowess = 1
+			}
+			trait_third_level = {
+				prowess = 1
+				monthly_prestige = 0.2
+			}		
+		}	
+	}	
+}
+
+sharingan_tomoe_4 = {
+	icon = "mangekyosharingan_4.dds"
+
+	same_opinion = 5
+	general_opinion = -5
+	martial = 1
+	intrigue = 1
+	prowess = 2 
+	monthly_prestige = 0.2
+	dread_baseline_add = 10
+	
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 100
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = sharingan_tomoe_4 }
+						has_trait_xp = {
+							trait = sharingan_tomoe_4
+							track = sharingan_tomoe_4_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = sharingan_tomoe_4 }
+					}
+				}
+				desc = trait_sharingan_tomoe_4
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = sharingan_tomoe_4
+					OR = {
+						has_trait_xp = {
+							trait = sharingan_tomoe_4
+							track = sharingan_tomoe_4_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_4_level_3
+			}
+			desc = trait_sharingan_tomoe_4_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_sharingan_tomoe_4_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = sharingan_tomoe_4 }
+						has_trait_xp = {
+							trait = sharingan_tomoe_4
+							track = sharingan_tomoe_4_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_4_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = sharingan_tomoe_4
+					OR = {
+						has_trait_xp = {
+							trait = sharingan_tomoe_4
+							track = sharingan_tomoe_4_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_sharingan_tomoe_4_desc_level_3
+			}
+			desc = trait_sharingan_tomoe_4_desc_level_2
+		}
+	}
+
+	tracks = {
+		sharingan_tomoe_4_track = {
+			trait_second_level = {
+				prowess = 2
+				monthly_prestige = 0.2
+				dread_baseline_add = 10
+				personal_scheme_resistance_add = 10
+				diplomacy_scheme_resistance = 5
+			    intrigue_scheme_resistance = 5
+			    stewardship_scheme_resistance = 5
+			    martial_scheme_resistance = 5
+			    prowess_scheme_resistance = 5
+			    learning_scheme_resistance = 5
+				owned_personal_scheme_success_chance_add = 15
+			}
+			trait_third_level = {
+				prowess = 2
+				monthly_prestige = 0.2
+				dread_baseline_add = 20
+				personal_scheme_resistance_add = 10
+				diplomacy_scheme_resistance = 5
+			    intrigue_scheme_resistance = 5
+			    stewardship_scheme_resistance = 5
+			    martial_scheme_resistance = 5
+			    prowess_scheme_resistance = 5
+			    learning_scheme_resistance = 5
+				owned_personal_scheme_success_chance_add = 15
+			}		
+		}	
+	}	
+}
+
+byakugan = {
+	icon = "byakugan.dds"
+
+	same_opinion = 5
+
+	prowess = 3
+	monthly_prestige = 0.5
+	personal_scheme_resistance_add = 10
+	diplomacy_scheme_resistance = 5
+	intrigue_scheme_resistance = 5
+	stewardship_scheme_resistance = 5
+	martial_scheme_resistance = 5
+	prowess_scheme_resistance = 5
+	learning_scheme_resistance = 5
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 300
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = byakugan }
+						has_trait_xp = {
+							trait = byakugan
+							track = byakugan_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = byakugan }
+					}
+				}
+				desc = trait_byakugan
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = byakugan
+					OR = {
+						has_trait_xp = {
+							trait = byakugan
+							track = byakugan_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_byakugan_level_3
+			}
+			desc = trait_byakugan_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_byakugan_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = byakugan }
+						has_trait_xp = {
+							trait = byakugan
+							track = byakugan_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_byakugan_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = byakugan
+					OR = {
+						has_trait_xp = {
+							trait = byakugan
+							track = byakugan_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_byakugan_desc_level_3
+			}
+			desc = trait_byakugan_desc_level_2
+		}
+	}
+
+	tracks = {
+		byakugan_track = {
+			trait_second_level = {
+				prowess = 2
+				personal_scheme_resistance_add = 10
+				diplomacy_scheme_resistance = 5
+				intrigue_scheme_resistance = 5
+				stewardship_scheme_resistance = 5
+				martial_scheme_resistance = 5
+				prowess_scheme_resistance = 5
+				learning_scheme_resistance = 5
+			}
+			trait_third_level = {
+				prowess = 5
+				monthly_prestige = 0.5
+				monthly_dynasty_prestige = 0.05
+				personal_scheme_resistance_add = 10
+				diplomacy_scheme_resistance = 5
+				intrigue_scheme_resistance = 5
+				stewardship_scheme_resistance = 5
+				martial_scheme_resistance = 5
+				prowess_scheme_resistance = 5
+				learning_scheme_resistance = 5
+			}		
+		}	
+	}	
+}

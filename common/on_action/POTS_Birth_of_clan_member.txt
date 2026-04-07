@@ -1,0 +1,27 @@
+﻿on_birthday = {
+    on_actions = {
+        child_birth_clan
+        child_birth_ninja
+    }
+}
+
+child_birth_clan = {
+    events = {
+        birth_clan.001
+        birth_clan.002
+        birth_clan.003
+        birth_clan.004
+        birth_clan.005
+        birth_clan.006
+        birth_clan.007
+        birth_clan.008
+        birth_clan.009
+        birth_clan.010
+        birth_clan.011
+    }
+}
+child_birth_ninja = {
+    events = {
+        birth_clan.011
+    }
+}

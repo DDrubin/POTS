@@ -1,0 +1,2276 @@
+﻿
+
+################ FORBIDDEN EYES ################
+forbiddengene = {
+	opposites = {
+		uchiha
+		hyuga
+	}
+	
+	index = 2015
+	name = trait_forbiddengene
+	
+	fame = yes
+	good = yes
+	
+	martial = 2
+	diplomacy = 2
+	intrigue = 2
+	prowess = 5
+
+	monthly_prestige = 0.6
+	
+	inbreeding_chance = -0.5
+	positive_random_genetic_chance = -0.45
+	inherit_chance = 1000
+	genetic = yes
+	
+	opposite_opinion = -50
+	
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 50
+	
+	
+}
+
+fushitenseigood = {
+	index = 675
+	health_trait = yes
+	health = 500
+	ruler_designer_cost = 200
+	good = yes
+	
+}
+
+fushitenseibad = {
+	index = 676
+	health_trait = yes
+	health = -500
+	ruler_designer_cost = -150
+	good = no
+	
+}
+
+
+#Tailed Beast
+one_tail = {
+	index = 678
+	physical = yes
+	health = 1
+	prowess = 10
+	monthly_dynasty_prestige = 0.4
+	monthly_prestige = 0.5
+	random_creation = 100
+	good = yes
+	
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 100
+	
+	
+}
+
+two_tail = {
+	index = 679
+	physical = yes
+	monthly_dynasty_prestige = 0.4
+	health = 1
+	prowess = 12
+	random_creation = 100
+	monthly_prestige = 1.2
+	good = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 110
+	
+	
+}
+
+three_tail = {
+	index = 680
+	physical = yes
+	monthly_dynasty_prestige = 0.4
+	health = 1
+	prowess = 15
+	monthly_prestige = 1.4
+	random_creation = 100
+	good = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 120
+	
+	
+}
+
+four_tail = {
+	index = 681
+	physical = yes
+	health = 1
+	monthly_dynasty_prestige = 0.4
+	prowess = 18
+	monthly_prestige = 0.6
+	random_creation = 100
+	good = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 130
+	
+	
+}
+
+five_tail = {
+	index = 682
+	physical = yes
+	monthly_dynasty_prestige = 0.4
+	health = 1
+	prowess = 20
+	random_creation = 100
+	monthly_prestige = 0.8
+	good = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 140
+	
+	
+}
+
+six_tail = {
+	index = 683
+	physical = yes
+	health = 1
+	monthly_dynasty_prestige = 0.4
+	prowess = 22
+	monthly_prestige = 0.7
+	random_creation = 100
+	good = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 150
+	
+
+}
+
+seven_tail = {
+	index = 684
+	physical = yes
+	martial = 2
+	health = 1
+	monthly_dynasty_prestige = 0.4
+	prowess = 25
+	monthly_prestige = 0.4
+	random_creation = 100
+	good = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 160	
+
+}
+
+eight_tail = {
+	index = 685
+	physical = yes
+	martial = 4
+	health = 1
+	monthly_dynasty_prestige = 0.5
+	prowess = 28
+	monthly_prestige = 0.8
+	random_creation = 100
+	good = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 170
+	
+
+}
+
+nine_tail = {
+	index = 686
+	physical = yes
+	martial = 6
+	health = 1
+	prowess = 35
+	monthly_dynasty_prestige = 0.6
+	monthly_prestige = 0.9
+	random_creation = 100
+	good = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 180
+}
+
+ten_tail = {
+	index = 687
+	physical = yes
+	martial = 10
+	health = 2
+	prowess = 60
+	monthly_dynasty_prestige = 2
+	monthly_prestige = 5
+	good = yes
+	shown_in_ruler_designer = yes
+	ruler_designer_cost = 300
+	
+
+}
+
+#Elemental Release
+firerelease = {
+	index = 689
+	martial = 2
+	prowess = 4
+	ruler_designer_cost = 50
+	inherit_chance = 40
+	good = yes
+
+}
+
+windrelease = {
+	index = 690
+	intrigue = 2
+	prowess = 4
+	ruler_designer_cost = 50
+	inherit_chance = 40
+	good = yes
+
+}
+
+lightningrelease = {
+	index = 691
+	diplomacy = 2
+	ruler_designer_cost = 50
+	prowess = 4
+	inherit_chance = 40
+	good = yes
+
+}
+
+earthrelease = {
+	index = 692
+	stewardship = 2
+	prowess = 4
+	inherit_chance = 40
+	ruler_designer_cost = 50
+	good = yes
+
+}
+
+waterrelease = {
+	index = 693
+	learning = 2
+	prowess = 4
+	ruler_designer_cost = 50
+	inherit_chance = 40
+	good = yes
+
+}
+
+icerelease = {
+	index = 694
+	intrigue = 2
+	learning = 3
+	good = yes
+	ruler_designer_cost = 80
+        monthly_dynasty_prestige = 0.05
+	prowess = 6
+	inherit_chance = 10
+
+}
+
+woodrelease = {
+	index = 695
+	stewardship = 4
+	learning = 3
+	good = yes
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.15
+	prowess = 8
+	inherit_chance = 10
+
+}
+
+lavarelease = {
+	index = 696
+	stewardship = 2
+	martial = 3
+	good = yes
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.05
+	prowess = 6
+	inherit_chance = 10
+
+}
+
+stormrelease = {
+	index = 697
+	learning = 2
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.05
+	diplomacy = 3
+	prowess = 6
+	good = yes
+	inherit_chance = 10
+
+}
+
+boilrelease = {
+	index = 698
+	learning = 2
+	martial = 3
+	good = yes
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.05
+	prowess = 6
+	inherit_chance = 10
+
+}
+
+dustrelease = {
+	good = yes
+	index = 699
+	stewardship = 3
+	intrigue = 2
+	martial = 3
+	good = yes
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.3
+	prowess = 8
+	inherit_chance = 10
+
+}
+
+explosionrelease = {
+	good = yes
+	index = 700
+	stewardship = 2
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.05
+	diplomacy = 3
+	prowess = 6
+	inherit_chance = 10
+
+}
+
+scorchrelease = {
+	good = yes
+	index = 701
+	intrigue = 2
+	martial = 3
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.05
+	prowess = 6
+	inherit_chance = 10
+
+}
+
+magnetrelease = {
+	good = yes
+	index = 702
+	stewardship = 2
+	intrigue = 3
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.05
+	prowess = 6
+	inherit_chance = 10
+
+}
+
+bone_magic = {
+	
+	martial = 3
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.05
+	prowess = 6
+	inherit_chance = 100
+	
+}
+
+yinrelease = {
+	good = yes
+	index = 703
+	learning = 2
+	prowess = 5
+	inherit_chance = 30
+	ruler_designer_cost = 50
+	monthly_dynasty_prestige = 0.04
+	
+}
+
+yangrelease = {
+	good = yes
+	index = 704
+	learning = 2
+	prowess = 5
+	inherit_chance = 30
+	ruler_designer_cost = 50
+	monthly_dynasty_prestige = 0.04
+	
+}
+
+yin_yangrelease = {
+	good = yes
+	index = 705
+	learning = 5
+	stewardship = 2
+	prowess = 8
+	inherit_chance = 20
+	ruler_designer_cost = 80
+	monthly_dynasty_prestige = 0.2
+	
+}
+
+medical_nin = {
+	good = yes
+	index = 712
+	learning = 5
+	health = 0.6
+	ruler_designer_cost = 20
+	monthly_dynasty_prestige = 0.05
+	inherit_chance = 0
+	
+}
+
+#Fuinjutsu
+seal_novice = {
+	good = yes
+	index = 713
+	icon = "ninjarank_anbu.dds"
+	
+	learning = 2
+	ruler_designer_cost = 20
+	shown_in_ruler_designer = yes
+	
+	inherit_chance = 0
+	
+}
+
+seal_basic = {
+	good = yes
+	index = 714
+	icon = "ninjarank_anbu.dds"
+	
+	learning = 5
+	ruler_designer_cost = 30
+	shown_in_ruler_designer = yes
+	
+	inherit_chance = 0
+	
+}
+
+seal_specialist = {
+	good = yes
+	index = 715
+	icon = "ninjarank_anbu.dds"
+	
+	learning = 6
+	ruler_designer_cost = 40
+	shown_in_ruler_designer = yes
+	
+	monthly_dynasty_prestige = 0.1
+	inherit_chance = 0
+	
+}
+
+seal_master = {
+	good = yes
+	index = 716
+	icon = "ninjarank_anbu.dds"
+	
+	learning = 8
+	ruler_designer_cost = 50
+	shown_in_ruler_designer = yes
+	
+	monthly_dynasty_prestige = 0.2
+	inherit_chance = 0
+	
+}
+
+seal_lives = {
+	good = yes
+	index = 717
+	name = trait_seal_lives
+	icon = "ninjarank_anbu.dds"
+	
+	learning = 10
+	prowess = 10
+	monthly_dynasty_prestige = 0.4
+	years_of_fertility = 50
+	ruler_designer_cost = 100
+	shown_in_ruler_designer = yes
+
+	life_expectancy = 1000
+	
+	negate_health_penalty_add = 1
+#	negate_fertility_penalty_add = 1
+	no_prowess_loss_from_age = yes
+	
+	
+}
+
+#omnigan = {
+#	good = yes
+#	index = 717
+#	intrigue = 1
+#	ruler_designer_cost = 25
+#	monthly_dynasty_prestige = 1.1
+#	inherit_chance = 0
+#	desc = {
+#		first_valid = {
+#			triggered_desc = {
+#				trigger = {
+#					NOT = { exists = this }
+#				}
+#				desc = trait_omnigan
+#			}
+#			desc = trait_omnigan_desc
+#		}
+#	}
+#}
+
+#ketsuryugan = {
+#	good = yes
+#	index = 718
+#	intrigue = 1
+#	ruler_designer_cost = 25
+#	monthly_dynasty_prestige = 1.1
+#	inherit_chance = 0
+#	desc = {
+#		first_valid = {
+#			triggered_desc = {
+#				trigger = {
+#					NOT = { exists = this }
+#				}
+#				desc = trait_ketsuryugan
+#			}
+#			desc = trait_ketsuryugan_desc
+#		}
+#	}
+#}
+
+#curse_mark = {
+
+	#index = 719
+#	intrigue = 1
+#	ruler_designer_cost = 25
+#	monthly_dynasty_prestige = 1.1
+#	inherit_chance = 0
+#	desc = {
+#		first_valid = {
+#			triggered_desc = {
+#				trigger = {
+#					NOT = { exists = this }
+#				}
+#				desc = trait_curse_mark
+#			}
+#			desc = trait_curse_mark_desc
+#		}
+#	}
+#}
+
+#katsuryokugan = {
+#	good = yes
+#	index = 720
+#	intrigue = 1
+#	ruler_designer_cost = 25
+#	monthly_dynasty_prestige = 1.1
+#	inherit_chance = 0
+#	desc = {
+#		first_valid = {
+#			triggered_desc = {
+#				trigger = {
+#					NOT = { exists = this }
+#				}
+#				desc = trait_atsuryokugan
+#			}
+#			desc = trait_atsuryokugan_desc
+#		}
+#	}
+#}
+
+otsotsuki_dynasty = {
+
+	index = 2801
+
+	icon = "bastard_founder.dds"
+
+	ruler_designer_cost = 1000
+	fame = yes
+	good = yes
+
+	shown_in_ruler_designer = yes
+	
+    inbreeding_chance = -10
+    positive_random_genetic_chance = 10
+    monthly_piety_gain_mult = 10
+    monthly_prestige_gain_mult = 10
+    monthly_income_mult = 10
+	monthly_dynasty_prestige_mult= 1
+	monthly_dynasty_prestige = 10
+	hostile_scheme_resistance_add = 25
+	personal_scheme_resistance_add = 25
+	diplomacy_scheme_resistance = 25
+    intrigue_scheme_resistance = 25
+    stewardship_scheme_resistance = 25
+    martial_scheme_resistance = 25
+    prowess_scheme_resistance = 25
+    learning_scheme_resistance = 25
+    advantage = 100
+    movement_speed = 10
+    build_speed = -10
+    build_gold_cost = -90
+    cultural_head_fascination_add = 100
+    cultural_head_fascination_mult = 100
+    monthly_county_control_change_add = 10
+    monthly_county_control_change_factor = 10
+    monthly_county_control_change_add_even_if_baron = 10
+    monthly_county_control_change_factor_even_if_baron = 10
+	monthly_lifestyle_xp_gain_mult = 1
+    levy_reinforcement_rate = 1
+}
+
+shinobi_dynasty = {
+	
+	index = 2802
+
+	opposites = {
+		lieutenant_class_shinigami
+		rokangai_citizen
+		head_captain_class_shinigami
+		substitute_shinigami
+		captain_class_shinigami
+	}
+
+	icon = "bastard_founder.dds"
+	ruler_designer_cost = 50
+	fame = yes
+	good = yes
+	inherit_chance = 100
+	shown_in_ruler_designer = yes
+	
+    positive_random_genetic_chance = 0.15
+    fertility = 0.1
+    movement_speed = 0.1
+	opposite_opinion = -100
+    build_speed = -0.1
+    build_gold_cost = -0.15
+    cultural_head_fascination_add = 2
+    cultural_head_fascination_mult = 0.3
+}
+
+near_death = {
+	index = 2803
+	name = trait_near_death
+	
+	icon = "incapable.dds"
+	ruler_designer_cost = -200
+	shown_in_ruler_designer = yes
+	
+	diplomacy = -10
+	martial = -16
+	intrigue = -10
+	learning = -14
+	prowess = -30
+	health = -1.5
+}
+
+barren = {
+	index = 2804
+	icon = "impotent.dds"
+	ruler_designer_cost = -200
+	shown_in_ruler_designer = yes
+	can_have_children = no
+}
+
+#perk traits
+
+Shadow_Clone_Jutsu = {
+	good = yes
+	index = 2805
+	icon = "Shadow_Clone_Jutsu.dds"
+	
+	shown_in_ruler_designer = no
+	direct_vassal_opinion = 5
+    vassal_levy_contribution_mult = 0.1
+	liege_opinion = 5
+}
+
+S_Rank_Ninjutsu = {
+	good = yes
+	index = 2805
+	icon = "S_Rank_Ninjutsu.dds"
+	
+	shown_in_ruler_designer = no
+	
+	martial = 3
+    learning = 2
+
+}
+
+S_Rank_Genjutsu = {
+	good = yes
+	index = 2805
+	icon = "S_Rank_Gen1jutsu.dds"
+	
+	shown_in_ruler_designer = no
+	
+    owned_hostile_scheme_success_chance_max_add = 30
+    intrigue = 4
+    learning = 2
+}
+
+S_Rank_Taijutsu = {
+	good = yes
+	index = 2805
+	icon = "S_Rank_Tai1jutsu.dds"
+	
+	shown_in_ruler_designer = no
+	
+	martial = 2
+    prowess = 12
+	
+}
+
+#learning potential traits
+
+low_talent = {
+	name = trait_low_talent
+	icon = "S_Rank_Gen1jutsu.dds"
+	
+	shown_in_ruler_designer = yes
+	
+    monthly_lifestyle_xp_gain_mult = 0.15
+
+	allow = {
+        OR = {
+            has_trait = shinobi_dynasty  # Trait A
+            has_trait = otsotsuki_dynasty    # Trait B
+        }
+    }
+
+	opposites = {
+		dull
+		intellect_bad
+		intellect_good_2 #To prevent multiple tiers of the same congenital trait
+		intellect_good_1
+		genius_talent
+		high_talent
+		med_talent
+	}
+
+	group = jutsu_talent
+	level = 1
+
+	ai_rationality = dominant_positive_ai_value
+
+	inherit_chance = {
+
+		base_chance = 50  # 15% base chance
+
+        modifier = {
+            factor = 2  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = genius_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1.5  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = high_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1.2  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = med_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = low_talent  # If a parent has the Intelligent trait
+            }
+        }
+    }
+
+    compatibility = {
+    	genius_talent = @pos_compat_medium
+    	high_talent = @pos_compat_medium
+		med_talent = @pos_compat_medium
+		low_talent = @pos_compat_medium
+		intellect_good_1 = @pos_compat_medium
+		intellect_good_2 = @pos_compat_medium
+		intellect_good_3 = @pos_compat_medium
+		intellect_bad_1 = @neg_compat_medium
+		intellect_bad_2 = @neg_compat_medium
+		intellect_bad_3 = @neg_compat_medium
+		dull = @neg_compat_medium
+	}
+
+	ruler_designer_cost = 50
+
+	genetic = yes
+	good = yes
+	physical = yes
+}
+
+med_talent = {
+	name = trait_med_talent
+	icon = "S_Rank_Gen1jutsu.dds"
+	
+	shown_in_ruler_designer = yes
+	
+    monthly_lifestyle_xp_gain_mult = 0.30
+
+
+	allow = {
+        OR = {
+            has_trait = shinobi_dynasty  # Trait A
+            has_trait = otsotsuki_dynasty    # Trait B
+        }
+    }
+
+	opposites = {
+		dull
+		intellect_bad
+		intellect_good_2 #To prevent multiple tiers of the same congenital trait
+		intellect_good_1
+		genius_talent
+		high_talent
+		low_talent
+	}
+
+	group = jutsu_talent
+	level = 2
+
+	ai_rationality = dominant_positive_ai_value
+
+	inherit_chance = {
+
+		base_chance = 35  # 15% base chance
+
+        modifier = {
+            factor = 2  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = genius_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1.5  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = high_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1.2  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = med_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = low_talent  # If a parent has the Intelligent trait
+            }
+        }
+    }
+
+    compatibility = {
+    	genius_talent = @pos_compat_medium
+    	high_talent = @pos_compat_medium
+		med_talent = @pos_compat_medium
+		low_talent = @pos_compat_medium
+		intellect_good_1 = @pos_compat_medium
+		intellect_good_2 = @pos_compat_medium
+		intellect_good_3 = @pos_compat_medium
+		intellect_bad_1 = @neg_compat_medium
+		intellect_bad_2 = @neg_compat_medium
+		intellect_bad_3 = @neg_compat_medium
+		dull = @neg_compat_medium
+	}
+
+	ruler_designer_cost = 100
+
+	genetic = yes
+	good = yes
+	physical = yes
+}
+
+high_talent = {
+	name = trait_high_talent
+	icon = "S_Rank_Gen1jutsu.dds"
+
+	shown_in_ruler_designer = yes
+	
+    monthly_lifestyle_xp_gain_mult = 0.50
+
+
+	opposites = {
+		dull
+		intellect_bad
+		intellect_good_2 #To prevent multiple tiers of the same congenital trait
+		intellect_good_1
+		genius_talent
+		med_talent
+		low_talent
+	}
+
+	allow = {
+        OR = {
+            has_trait = shinobi_dynasty  # Trait A
+            has_trait = otsotsuki_dynasty    # Trait B
+        }
+    }
+
+	group = jutsu_talent
+	level = 3
+
+	ai_rationality = dominant_positive_ai_value
+
+	inherit_chance = {
+
+		base_chance = 25  # 15% base chance
+
+        modifier = {
+            factor = 2  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = genius_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1.5  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = high_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1.2  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = med_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = low_talent  # If a parent has the Intelligent trait
+            }
+        }
+    }
+
+    compatibility = {
+    	genius_talent = @pos_compat_medium
+    	high_talent = @pos_compat_medium
+		med_talent = @pos_compat_medium
+		low_talent = @pos_compat_medium
+		intellect_good_1 = @pos_compat_medium
+		intellect_good_2 = @pos_compat_medium
+		intellect_good_3 = @pos_compat_medium
+		intellect_bad_1 = @neg_compat_medium
+		intellect_bad_2 = @neg_compat_medium
+		intellect_bad_3 = @neg_compat_medium
+		dull = @neg_compat_medium
+	}
+
+	ruler_designer_cost = 150
+
+	genetic = yes
+	good = yes
+	physical = yes
+}
+
+genius_talent = {
+	name = trait_genius_talent
+	icon = "S_Rank_Gen1jutsu.dds"
+	
+	shown_in_ruler_designer = yes
+	
+    monthly_lifestyle_xp_gain_mult = 0.75
+
+
+	allow = {
+        OR = {
+            has_trait = shinobi_dynasty  # Trait A
+            has_trait = otsotsuki_dynasty    # Trait B
+        }
+    }
+
+	opposites = {
+		dull
+		intellect_bad
+		intellect_good_2 #To prevent multiple tiers of the same congenital trait
+		intellect_good_1
+		high_talent
+		med_talent
+		low_talent
+	}
+
+	group = jutsu_talent
+	level = 4
+
+	ai_rationality = dominant_positive_ai_value
+
+	inherit_chance = {
+
+		base_chance = 15  # 15% base chance
+
+        modifier = {
+            factor = 2  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = genius_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1.5  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = high_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1.2  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = med_talent  # If a parent has the Intelligent trait
+            }
+        }
+
+        modifier = {
+            factor = 1  # 1.5x the chance (22.5%)
+            any_parent = {
+                has_trait = low_talent  # If a parent has the Intelligent trait
+            }
+        }
+    }
+
+    compatibility = {
+    	genius_talent = @pos_compat_medium
+    	high_talent = @pos_compat_medium
+		med_talent = @pos_compat_medium
+		low_talent = @pos_compat_medium
+		intellect_good_1 = @pos_compat_medium
+		intellect_good_2 = @pos_compat_medium
+		intellect_good_3 = @pos_compat_medium
+		intellect_bad_1 = @neg_compat_medium
+		intellect_bad_2 = @neg_compat_medium
+		intellect_bad_3 = @neg_compat_medium
+		dull = @neg_compat_medium
+	}
+
+	ruler_designer_cost = 200
+
+	genetic = yes
+	good = yes
+	physical = yes
+}
+
+#########Hyuga expansion#########
+
+bones_and_joints = {
+	icon = "byakugan.dds"
+	good = yes
+	physical = yes
+	health = 0.05
+	prowess = 1
+	movement_speed = 0.05
+	ruler_designer_cost = 20
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = bones_and_joints }
+						has_trait_xp = {
+							trait = bones_and_joints
+							track = bones_and_joints_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = bones_and_joints_track }
+					}
+				}
+				desc = trait_bones_and_joints
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = bones_and_joints
+					OR = {
+						has_trait_xp = {
+							trait = bones_and_joints
+							track = bones_and_joints_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_bones_and_joints_level_3
+			}
+			desc = trait_bones_and_joints_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_bones_and_joints_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = bones_and_joints }
+						has_trait_xp = {
+							trait = bones_and_joints
+							track = bones_and_joints_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_bones_and_joints_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = bones_and_joints
+					OR = {
+						has_trait_xp = {
+							trait = bones_and_joints
+							track = bones_and_joints_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_bones_and_joints_desc_level_3
+			}
+			desc = trait_bones_and_joints_desc_level_2
+		}
+	}
+
+	tracks = {
+		bones_and_joints_track = {
+			trait_second_level = {
+				health = 0.05
+				prowess = 3
+				movement_speed = 0.1
+			}
+			trait_third_level = {
+				health = 0.05
+				prowess = 5
+				movement_speed = 0.2
+			}		
+		}	
+	}	
+}
+
+muscles_and_speed = {
+	icon = "byakugan.dds"
+
+	health = 0.02
+	prowess = 1
+	movement_speed = 0.05
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 20
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = muscles_and_speed }
+						has_trait_xp = {
+							trait = muscles_and_speed
+							track = muscles_and_speed_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = muscles_and_speed }
+					}
+				}
+				desc = trait_muscles_and_speed
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = muscles_and_speed
+					OR = {
+						has_trait_xp = {
+							trait = muscles_and_speed
+							track = muscles_and_speed_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_muscles_and_speed_level_3
+			}
+			desc = trait_muscles_and_speed_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = muscles_and_speed_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = muscles_and_speed }
+						has_trait_xp = {
+							trait = muscles_and_speed
+							track = muscles_and_speed_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_muscles_and_speed_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = muscles_and_speed
+					OR = {
+						has_trait_xp = {
+							trait = muscles_and_speed
+							track = muscles_and_speed_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_muscles_and_speed_desc_level_3
+			}
+			desc = trait_muscles_and_speed_desc_level_2
+		}
+	}
+
+	tracks = {
+		muscles_and_speed_track = {
+			trait_second_level = {
+				health = 0.05
+				prowess = 3
+				movement_speed = 0.1
+			}
+			trait_third_level = {
+				health = 0.05
+				prowess = 5
+				movement_speed = 0.2
+			}		
+		}	
+	}	
+}
+
+
+internal_organs_and_chakras = {
+	icon = "byakugan.dds"
+
+	health = 0.05
+	fertility  = 0.05
+	prowess = 2
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 20
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = internal_organs_and_chakras }
+						has_trait_xp = {
+							trait = internal_organs_and_chakras
+							track = internal_organs_and_chakras_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = internal_organs_and_chakras }
+					}
+				}
+				desc = trait_internal_organs_and_chakras
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = internal_organs_and_chakras
+					OR = {
+						has_trait_xp = {
+							trait = internal_organs_and_chakras
+							track = internal_organs_and_chakras_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_internal_organs_and_chakras_level_3
+			}
+			desc = trait_internal_organs_and_chakras_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_internal_organs_and_chakras_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = internal_organs_and_chakras }
+						has_trait_xp = {
+							trait = internal_organs_and_chakras
+							track = internal_organs_and_chakras_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_internal_organs_and_chakras_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = internal_organs_and_chakras
+					OR = {
+						has_trait_xp = {
+							trait = internal_organs_and_chakras
+							track = internal_organs_and_chakras_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_internal_organs_and_chakras_desc_level_3
+			}
+			desc = trait_internal_organs_and_chakras_desc_level_2
+		}
+	}
+
+	tracks = {
+		internal_organs_and_chakras_track = {
+			trait_second_level = {
+				health = 0.05
+				fertility  = 0.05
+				prowess = 4
+			}
+			trait_third_level = {
+				health = 0.05
+				fertility  = 0.1
+				prowess = 6
+			}		
+		}	
+	}	
+}
+
+
+reflexes_and_nervous_system = {
+	icon = "byakugan.dds"
+
+	intrigue = 1
+    diplomacy_scheme_resistance = 5
+    intrigue_scheme_resistance = 5
+    martial_scheme_resistance = 5
+    prowess_scheme_resistance = 5
+    learning_scheme_resistance = 5
+    enemy_personal_scheme_success_chance_add = -5
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 20
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = reflexes_and_nervous_system }
+						has_trait_xp = {
+							trait = reflexes_and_nervous_system
+							track = reflexes_and_nervous_system_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = reflexes_and_nervous_system }
+					}
+				}
+				desc = trait_reflexes_and_nervous_system
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = reflexes_and_nervous_system
+					OR = {
+						has_trait_xp = {
+							trait = reflexes_and_nervous_system
+							track = reflexes_and_nervous_system_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_reflexes_and_nervous_system_level_3
+			}
+			desc = trait_reflexes_and_nervous_system_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_reflexes_and_nervous_system_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = reflexes_and_nervous_system }
+						has_trait_xp = {
+							trait = reflexes_and_nervous_system
+							track = reflexes_and_nervous_system_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_reflexes_and_nervous_system_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = reflexes_and_nervous_system
+					OR = {
+						has_trait_xp = {
+							trait = reflexes_and_nervous_system
+							track = reflexes_and_nervous_system_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_reflexes_and_nervous_system_desc_level_3
+			}
+			desc = trait_reflexes_and_nervous_system_desc_level_2
+		}
+	}
+
+	tracks = {
+		reflexes_and_nervous_system_track = {
+			trait_second_level = {
+				intrigue = 2
+   				diplomacy_scheme_resistance = 5
+				intrigue_scheme_resistance = 5
+				martial_scheme_resistance = 5
+				prowess_scheme_resistance = 5
+				learning_scheme_resistance = 5
+    			enemy_personal_scheme_success_chance_add = -5
+			}
+			trait_third_level = {
+				intrigue = 3
+    			diplomacy_scheme_resistance = 5
+			    intrigue_scheme_resistance = 5
+			    martial_scheme_resistance = 5
+			    prowess_scheme_resistance = 5
+			    learning_scheme_resistance = 5
+    			enemy_personal_scheme_success_chance_add = -10
+			}		
+		}	
+	}	
+}
+
+final_stage_of_physical_development = {
+	icon = "byakugan.dds"
+
+	prowess = 2
+    health = 1
+  	fertility = 0.1
+    defender_advantage  = 1
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 50
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = final_stage_of_physical_development }
+						has_trait_xp = {
+							trait = final_stage_of_physical_development
+							track = final_stage_of_physical_development_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = final_stage_of_physical_development }
+					}
+				}
+				desc = trait_final_stage_of_physical_development
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = final_stage_of_physical_development
+					OR = {
+						has_trait_xp = {
+							trait = final_stage_of_physical_development
+							track = final_stage_of_physical_development_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_final_stage_of_physical_development_level_3
+			}
+			desc = trait_final_stage_of_physical_development_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_final_stage_of_physical_development_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = final_stage_of_physical_development }
+						has_trait_xp = {
+							trait = final_stage_of_physical_development
+							track = final_stage_of_physical_development_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_final_stage_of_physical_development_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = final_stage_of_physical_development
+					OR = {
+						has_trait_xp = {
+							trait = final_stage_of_physical_development
+							track = final_stage_of_physical_development_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_final_stage_of_physical_development_desc_level_3
+			}
+			desc = trait_final_stage_of_physical_development_desc_level_2
+		}
+	}
+
+	tracks = {
+		final_stage_of_physical_development_track = {
+			trait_second_level = {
+				prowess = 4
+    			health = 0.05
+  				fertility = 0.2
+    			defender_advantage  = 3
+			}
+			trait_third_level = {
+				prowess = 6
+    			health = 0.05
+  				fertility = 0.3
+    			defender_advantage  = 5
+    			monthly_dynasty_prestige = 0.2
+			}		
+		}	
+	}	
+}
+
+###########SENJU DEVELOPMENT############
+vitality_and_regeneration = {
+	icon = "byakugan.dds"
+
+    health = 0.05
+  	fertility = 0.1
+  	life_expectancy = 1
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 50
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = vitality_and_regeneration }
+						has_trait_xp = {
+							trait = vitality_and_regeneration
+							track = vitality_and_regeneration_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = vitality_and_regeneration }
+					}
+				}
+				desc = trait_vitality_and_regeneration
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = vitality_and_regeneration
+					OR = {
+						has_trait_xp = {
+							trait = vitality_and_regeneration
+							track = vitality_and_regeneration_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_vitality_and_regeneration_level_3
+			}
+			desc = trait_vitality_and_regeneration_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_vitality_and_regeneration_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = vitality_and_regeneration }
+						has_trait_xp = {
+							trait = vitality_and_regeneration
+							track = vitality_and_regeneration_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_vitality_and_regeneration_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = vitality_and_regeneration
+					OR = {
+						has_trait_xp = {
+							trait = vitality_and_regeneration
+							track = vitality_and_regeneration_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_vitality_and_regeneration_desc_level_3
+			}
+			desc = trait_vitality_and_regeneration_desc_level_2
+		}
+	}
+
+	tracks = {
+		vitality_and_regeneration_track = {
+			trait_second_level = {
+				health = 0.05
+				fertility = 0.2
+				life_expectancy = 5
+			}
+			trait_third_level = {
+				health = 0.05
+				fertility = 0.3
+				life_expectancy = 7
+			}		
+		}	
+	}	
+}
+
+wooden_style = {
+	icon = "byakugan.dds"
+
+	enemy_hard_casualty_modifier = 0.02
+	monthly_county_control_growth_factor = 0.2
+    defender_advantage = 2
+    development_growth_factor = 0.2
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 50
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = wooden_style }
+						has_trait_xp = {
+							trait = wooden_style
+							track = wooden_style_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = wooden_style }
+					}
+				}
+				desc = trait_wooden_style
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = wooden_style
+					OR = {
+						has_trait_xp = {
+							trait = wooden_style
+							track = wooden_style_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_wooden_style_level_3
+			}
+			desc = trait_wooden_style_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_wooden_style_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = wooden_style }
+						has_trait_xp = {
+							trait = wooden_style
+							track = wooden_style_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_wooden_style_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = wooden_style
+					OR = {
+						has_trait_xp = {
+							trait = wooden_style
+							track = wooden_style_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_wooden_style_desc_level_3
+			}
+			desc = trait_wooden_style_desc_level_2
+		}
+	}
+
+	tracks = {
+		wooden_style_track = {
+			trait_second_level = {
+				enemy_hard_casualty_modifier = 0.05
+				monthly_county_control_growth_factor = 0.5
+			    defender_advantage = 4
+			    development_growth_factor = 0.5
+			}
+			trait_third_level = {
+				enemy_hard_casualty_modifier = 0.1
+				monthly_county_control_growth_factor = 0.7
+			    defender_advantage = 7
+			    development_growth_factor = 0.7
+			}		
+		}	
+	}	
+}
+
+chakra_and_elemental_balance = {
+	icon = "byakugan.dds"
+
+	learning = 1
+	monthly_piety_gain_mult = 0.1
+	prowess = 2
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 50
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = chakra_and_elemental_balance }
+						has_trait_xp = {
+							trait = chakra_and_elemental_balance
+							track = chakra_and_elemental_balance_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = chakra_and_elemental_balance }
+					}
+				}
+				desc = trait_chakra_and_elemental_balance
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = chakra_and_elemental_balance
+					OR = {
+						has_trait_xp = {
+							trait = chakra_and_elemental_balance
+							track = chakra_and_elemental_balance_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_chakra_and_elemental_balance_level_3
+			}
+			desc = trait_chakra_and_elemental_balance_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_chakra_and_elemental_balance_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = chakra_and_elemental_balance }
+						has_trait_xp = {
+							trait = chakra_and_elemental_balance
+							track = chakra_and_elemental_balance_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_chakra_and_elemental_balance_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = chakra_and_elemental_balance
+					OR = {
+						has_trait_xp = {
+							trait = chakra_and_elemental_balance
+							track = chakra_and_elemental_balance_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_chakra_and_elemental_balance_desc_level_3
+			}
+			desc = trait_chakra_and_elemental_balance_desc_level_2
+		}
+	}
+
+	tracks = {
+		chakra_and_elemental_balance_track = {
+			trait_second_level = {
+				learning = 1
+				monthly_piety_gain_mult = 0.3
+				prowess = 4
+			}
+			trait_third_level = {
+				learning = 2
+				monthly_piety_gain_mult = 0.5
+				prowess = 6
+			}		
+		}	
+	}	
+}
+
+physical_strength = {
+	icon = "byakugan.dds"
+
+	prowess = 1
+    health = 0.05
+  	advantage  = 2
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 50
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = physical_strength }
+						has_trait_xp = {
+							trait = physical_strength
+							track = physical_strength_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = physical_strength }
+					}
+				}
+				desc = trait_physical_strength
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = physical_strength
+					OR = {
+						has_trait_xp = {
+							trait = physical_strength
+							track = physical_strength_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_physical_strength_level_3
+			}
+			desc = trait_physical_strength_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_physical_strength_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = physical_strength }
+						has_trait_xp = {
+							trait = physical_strength
+							track = physical_strength_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_physical_strength_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = physical_strength
+					OR = {
+						has_trait_xp = {
+							trait = physical_strength
+							track = physical_strength_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_physical_strength_desc_level_3
+			}
+			desc = trait_physical_strength_desc_level_2
+		}
+	}
+
+	tracks = {
+		physical_strength_track = {
+			trait_second_level = {
+				prowess = 2
+			    health = 0.05
+			  	advantage  = 4
+			}
+			trait_third_level = {
+				prowess = 3
+			    health = 0.05
+			  	advantage  = 6
+			}		
+		}	
+	}	
+}
+
+natural_connection = {
+	icon = "byakugan.dds"
+
+    intrigue_scheme_resistance = 5
+    martial_scheme_resistance = 5
+    prowess_scheme_resistance = 5
+    supply_limit_mult = 0.2
+  	hard_casualty_modifier = -0.05
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 50
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = natural_connection }
+						has_trait_xp = {
+							trait = natural_connection
+							track = natural_connection_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = natural_connection }
+					}
+				}
+				desc = trait_natural_connection
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = natural_connection
+					OR = {
+						has_trait_xp = {
+							trait = natural_connection
+							track = natural_connection_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_natural_connection_level_3
+			}
+			desc = trait_natural_connection_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_natural_connection_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = natural_connection }
+						has_trait_xp = {
+							trait = natural_connection
+							track = natural_connection_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_natural_connection_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = natural_connection
+					OR = {
+						has_trait_xp = {
+							trait = natural_connection
+							track = natural_connection_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_natural_connection_desc_level_3
+			}
+			desc = trait_natural_connection_desc_level_2
+		}
+	}
+
+	tracks = {
+		natural_connection_track = {
+			trait_second_level = {
+			    intrigue_scheme_resistance = 5
+			    martial_scheme_resistance = 5
+			    prowess_scheme_resistance = 5
+			    supply_limit_mult  = 0.33
+			  	hard_casualty_modifier  = -0.1
+			}
+			trait_third_level = {
+				intrigue_scheme_resistance = 5
+			    martial_scheme_resistance = 5
+			    prowess_scheme_resistance = 5
+			    scheme_discovery_chance_mult = 0.15
+			    supply_limit_mult  = 0.5
+			  	hard_casualty_modifier  = -0.15
+			}		
+		}	
+	}	
+}
+
+legacy_of_asura = {
+	icon = "byakugan.dds"
+
+	prowess = 1
+    health = 0.05
+  	fertility = 0.1
+	life_expectancy = 5
+	monthly_prestige_gain_mult = 0.1
+	monthly_piety_gain_mult = 0.1
+	dread_gain_mult = 0.1
+	martial = 3
+    defender_advantage = 3
+    monthly_dynasty_prestige = 1
+
+	good = yes
+	physical = yes
+
+	ruler_designer_cost = 100
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = {
+							NOT = { exists = this }
+						}
+					}
+					trigger_else_if = {
+						limit = { has_trait = legacy_of_asura }
+						has_trait_xp = {
+							trait = legacy_of_asura
+							track = legacy_of_asura_track
+							value < 50
+						}
+					}
+					trigger_else = {
+						NOT = { has_trait = legacy_of_asura }
+					}
+				}
+				desc = trait_legacy_of_asura
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = legacy_of_asura
+					OR = {
+						has_trait_xp = {
+							trait = legacy_of_asura
+							track = legacy_of_asura_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_legacy_of_asura_level_3
+			}
+			desc = trait_legacy_of_asura_level_2
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_legacy_of_asura_desc
+			}
+			triggered_desc = {
+				trigger = {
+					trigger_if = {
+						limit = { has_trait = legacy_of_asura }
+						has_trait_xp = {
+							trait = legacy_of_asura
+							track = legacy_of_asura_track
+							value < 50
+						}
+					}
+				}
+				desc = trait_legacy_of_asura_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait = legacy_of_asura
+					OR = {
+						has_trait_xp = {
+							trait = legacy_of_asura
+							track = legacy_of_asura_track
+							value = 100
+						}
+					}
+				}
+				desc = trait_legacy_of_asura_desc_level_3
+			}
+			desc = trait_legacy_of_asura_desc_level_2
+		}
+	}
+
+	tracks = {
+		legacy_of_asura_track = {
+			trait_second_level = {
+				prowess = 2
+			    health = 0.05
+			  	fertility = 0.2
+				life_expectancy = 5
+				monthly_prestige_gain_mult = 0.2
+				monthly_piety_gain_mult = 0.2
+				dread_gain_mult = 0.2
+				martial = 2
+			    defender_advantage = 2
+			    monthly_dynasty_prestige = 1.5
+			}
+			trait_third_level = {
+				prowess = 3
+			    health = 0.05
+			  	fertility = 0.3
+				life_expectancy = 5
+				monthly_prestige_gain_mult = 0.3
+				monthly_piety_gain_mult = 0.3
+				dread_gain_mult = 0.3
+				martial = 2
+			    defender_advantage = 10
+			    monthly_dynasty_prestige = 2
+			}		
+		}	
+	}	
+}

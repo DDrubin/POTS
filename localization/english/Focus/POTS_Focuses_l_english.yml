@@ -1,0 +1,50 @@
+﻿l_english:
+ ninjutsu_name:1 "Ninjutsu"
+ninjutsu_focus:1 "Ninjutsu"
+ninjutsu_focus_desc:0 "Ninjutsu (忍術, Literally meaning: Ninja Techniques) are techniques that use chakra and allow the user to perform supernatural feats. Unlike genjutsu, which creates illusions, the effects of ninjutsu are real and can range from elemental manipulation to space-time techniques."
+ninjutsu_focus_effect_desc:0 "Focusing on Ninjutsu grants:"
+
+genjutsu_name:1 "Genjutsu"
+genjutsu_focus:1 "Genjutsu"
+genjutsu_focus_desc:1 "Genjutsu (幻術, Literally meaning: Illusionary Techniques) are techniques that use chakra to manipulate the target's senses and create illusions. Unlike ninjutsu, the effects are not real—they exist only in the target's mind and require precise chakra control to execute effectively."
+
+taijutsu_name:1 "Taijutsu"
+taijutsu_focus:1 "Taijutsu"
+taijutsu_focus_desc:1 "Taijutsu (体術, Literally meaning: Body Techniques) are combat techniques that use the physical body without relying on chakra. These include hand-to-hand combat, grappling, and weapon techniques. Mastery requires rigorous physical training and perfects natural human abilities."
+taijutsu_focus_effect_desc:0 "Focusing on Taijutsu grants:"
+genjutsu_focus_effect_desc:0 "Focusing on Genjutsu grants:"
+
+jutsu_1.t:0 "Basic Ninjutsu Proficiency"
+jutsu_2.t:0 "Elemental Nature Foundation"
+jutsu_3.t:0 "Intermediate Ninjutsu Mastery"
+jutsu_4.t:0 "Advanced Elemental Techniques"
+
+jutsu_6.t:0 "High-Level Ninjutsu Expertise"
+
+jutsu_8.t:0 "Basic Illusion Techniques"
+jutsu_9.t:0 "Intermediate Genjutsu Application"
+jutsu_10.t:0 "Advanced Sensory Manipulation"
+jutsu_11.t:0 "Complex Illusion Creation"
+jutsu_12.t:0 "High-Level Genjutsu Mastery"
+
+jutsu_14.t:0 "Fundamental Taijutsu Skills"
+jutsu_15.t:0 "Intermediate Combat Techniques"
+jutsu_16.t:0 "Advanced Martial Arts"
+jutsu_17.t:0 "Weapon Specialization"
+jutsu_18.t:0 "Elite Taijutsu Mastery"
+
+jutsu_5.t:0 "Shadow Clone Technique"
+trait_Shadow_Clone_Jutsu_desc:0 "An advanced ninjutsu that creates multiple tangible copies of the user. Each clone can act independently, attack, and perform jutsu, dispersing into chakra upon impact. Mastery requires precise chakra control to avoid overexertion."
+
+jutsu_7.t:0 "Legendary Ninjutsu Prowess"
+trait_S_Rank_Ninjutsu_desc:0 "The ability to execute high-level ninjutsu with unmatched precision and power. This mastery allows the user to perform S-rank techniques efficiently, manipulating chakra and elements in ways few can counter."
+
+jutsu_13.t:0 "Ultimate Illusion Techniques"
+trait_S_Rank_Genjutsu_desc:0 "A supreme command of genjutsu that can distort perception, manipulate senses, and trap opponents in highly realistic illusions. S-rank mastery enables the user to affect multiple targets or create persistent, complex illusions."
+
+jutsu_19.t:0 "Peak Physical Combat Prowess"
+trait_S_Rank_Taijutsu_desc:0 "Exceptional taijutsu skill that combines strength, speed, reflexes, and precision. Users can overwhelm opponents with rapid, fluid strikes, predict movements, and turn their body into a near-perfect weapon in hand-to-hand combat."
+
+
+jutsu_lifestyle_name:0 "Jutsu Specialization"
+jutsu_lifestyle_desc:0 "This path focuses on mastering the three main combat disciplines of the shinobi arts. Through dedicated training in ninjutsu, genjutsu, and taijutsu, you develop into a versatile warrior capable of adapting to any battlefield situation and overcoming diverse opponents."

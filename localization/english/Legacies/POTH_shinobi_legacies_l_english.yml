@@ -1,0 +1,512 @@
+﻿l_english:
+
+ # Shinobi
+shinobi_legacy_track_name:0 "Shinobi Arts"
+shinobi_legacy_track_desc:0 "The foundational path of the shinobi, mastering the three core disciplines of ninjutsu, genjutsu, and taijutsu. This legacy represents the versatile combat expertise that forms the backbone of any great ninja village's military power."
+
+shinobi_legacy_1_name:0 "Rapid Technique Assimilation"
+shinobi_legacy_1_desc:0 "The shinobi demonstrates exceptional capacity to observe, learn, and replicate various shinobi techniques with minimal instruction, a trait that marks them as a prodigious talent worthy of specialized training."
+
+shinobi_legacy_2_name:0 "Combat Discipline Mastery"
+shinobi_legacy_2_desc:0 "Through rigorous training and practical experience, the shinobi achieves remarkable proficiency across all combat disciplines, enabling them to seamlessly blend ninjutsu, taijutsu, and genjutsu in battle with flawless execution."
+
+shinobi_legacy_3_name:0 "Battlefield Strategy"
+shinobi_legacy_3_desc:0 "The shinobi develops advanced tactical thinking and strategic planning capabilities, allowing them to analyze complex combat situations, predict enemy movements, and formulate effective counter-strategies mid-battle."
+
+shinobi_legacy_4_name:0 "Elite Shinobi Training"
+shinobi_legacy_4_desc:0 "Access to specialized training methods and secret techniques reserved for jōnin-level operatives, honing the shinobi's skills to near-perfection and preparing them for leadership roles within their village's military structure."
+
+shinobi_legacy_5_name:0 "Complete Shinobi Pinnacle"
+shinobi_legacy_5_desc:0 "The shinobi achieves complete mastery over all shinobi arts, representing the ultimate evolution of a ninja who has transcended specialization to become a truly balanced and formidable combatant capable of facing any threat."
+
+senju_legacy_track_name:0 "Senju Vitality"
+senju_legacy_track_desc:0 "The Senju Clan legacy embodies immense life force, extraordinary chakra reserves, and physical resilience. This bloodline is renowned for producing shinobi of exceptional stamina and vitality, traits that made them worthy rivals to the Uchiha throughout history."
+
+senju_legacy_1_name:0 "Enhanced Life Energy"
+senju_legacy_1_desc:0 "The shinobi manifests the characteristic Senju vitality through increased physical stamina and accelerated healing capabilities, allowing them to endure prolonged battles that would exhaust ordinary ninja."
+
+senju_legacy_2_name:0 "Abundant Chakra Reserves"
+senju_legacy_2_desc:0 "The shinobi awakens to the Senju's legendary chakra capacity, possessing reserves far beyond normal shinobi, enabling them to perform numerous high-level techniques without tiring and overpowering opponents through sheer volume of chakra."
+
+senju_legacy_3_name:0 "Clan Heritage Knowledge"
+senju_legacy_3_desc:0 "Access to ancient Senju wisdom, battle tactics, and secret techniques passed down through generations, including specialized ninjutsu and taijutsu styles developed by the Clan of a Thousand Skills."
+
+senju_legacy_4_name:0 "Peak Physical Condition"
+senju_legacy_4_desc:0 "The shinobi reaches the pinnacle of Senju physical potential, achieving extraordinary strength, speed, and durability that made the clan feared on the battlefield and worthy founders of Konohagakure."
+
+senju_legacy_5_name:0 "Wood Release Aptitude"
+senju_legacy_5_desc:0 "The rare potential for Mokuton awakens, allowing the shinobi to combine earth and water natures to create wood and control plant life, following in the footsteps of Hashirama Senju, the God of Shinobi."
+
+yurushi_legacy_track_name:0 "Yūhi Bloodline Legacy"
+yurushi_legacy_track_desc:0 "The Yūhi Bloodline embodies unparalleled mastery of genjutsu. This legacy produces shinobi who can manipulate perception, influence thought, and control the battlefield through illusions. Their talent for mental warfare makes them formidable in both individual duels and large-scale conflicts."
+
+yurushi_legacy_1_name:0 "Enhanced Perception"
+yurushi_legacy_1_desc:0 "The shinobi's senses are finely attuned, allowing them to detect subtle cues, anticipate movements, and exploit mental weaknesses in opponents before casting illusions."
+
+yurushi_legacy_2_name:0 "Illusion Precision"
+yurushi_legacy_2_desc:0 "The user refines genjutsu to a razor-sharp edge, creating illusions that are highly realistic and difficult to resist. Even experienced shinobi struggle to distinguish reality from deception."
+yurushi_legacy_3_name:0 "Advanced Mind Manipulation"
+yurushi_legacy_3_desc:0 "Genjutsu techniques now extend to controlling opponents’ actions, manipulating memories, or inducing complex psychological effects, giving the user dominance over the battlefield."
+
+yurushi_legacy_4_name:0 "Master of Deception"
+yurushi_legacy_4_desc:0 "The shinobi can weave multiple layers of illusions simultaneously, deceive groups of opponents, and hide their own presence and intentions with near-perfect subtlety."
+
+yurushi_legacy_5_name:0 "Genjutsu Virtuoso"
+yurushi_legacy_5_desc:0 "The pinnacle of the Yūhi legacy: unparalleled command over illusions, capable of bending perception to the extreme, trapping opponents in long-lasting or near-total mental constructs while remaining fully aware and unharmed."
+hirameki_legacy_track_name:0 "Hirameki Bloodline Legacy"
+hirameki_legacy_track_desc:0 "The Hirameki Bloodline specializes in the manipulation of light, blending offense, defense, and deception. This legacy allows shinobi to generate blinding brilliance, create illusions, and form solid constructs from light itself, making them versatile and unpredictable in battle."
+
+hirameki_legacy_1_name:0 "Luminescent Awareness"
+hirameki_legacy_1_desc:0 "The shinobi gains heightened visual perception, able to track subtle movements and react to attacks with precision, even under low-light or dazzling conditions."
+
+hirameki_legacy_2_name:0 "Blinding Flash"
+hirameki_legacy_2_desc:0 "The user can emit bursts of concentrated light to disorient and temporarily blind opponents, creating openings for attack or escape."
+
+hirameki_legacy_3_name:0 "Illusory Light Manipulation"
+hirameki_legacy_3_desc:0 "Light can now be shaped into realistic illusions, fooling enemies’ senses with motion, texture, and depth that rivals reality."
+
+hirameki_legacy_4_name:0 "Solid Light Constructs"
+hirameki_legacy_4_desc:0 "The shinobi forms tangible constructs from hardened light, including barriers, weapons, and projectiles, combining offense and defense into a single versatile tool."
+
+hirameki_legacy_5_name:0 "Master of Radiance"
+hirameki_legacy_5_desc:0 "The ultimate stage of the Hirameki legacy: complete control over light itself. The user can manipulate illumination on massive scales, create near-impenetrable defenses, and craft devastating, perfectly realistic illusions to dominate any battlefield."
+yu_legacy_track_name:0 "Yu Bloodline Legacy"
+yu_legacy_track_desc:0 "The Yu Bloodline excels in psychological warfare, strategy, and subtle manipulation. This legacy produces shinobi capable of reading intentions, influencing emotions, and controlling the flow of battle through mental prowess rather than sheer strength."
+
+yu_legacy_1_name:0 "Keen Insight"
+yu_legacy_1_desc:0 "The shinobi develops acute perception, able to detect hidden motives, anticipate enemy actions, and read the emotional states of others with extraordinary accuracy."
+
+yu_legacy_2_name:0 "Emotional Manipulation"
+yu_legacy_2_desc:0 "The user can subtly influence allies and opponents alike, boosting morale or instilling fear, guiding the flow of combat without overt confrontation."
+
+yu_legacy_3_name:0 "Tactical Cunning"
+yu_legacy_3_desc:0 "The shinobi excels at battlefield strategy, crafting plans and maneuvers that exploit weaknesses and manipulate opponents into traps or disadvantageous positions."
+
+yu_legacy_4_name:0 "Master of Deception"
+yu_legacy_4_desc:0 "The user becomes a consummate manipulator, weaving misinformation, illusions, and feints that can confuse and control multiple adversaries simultaneously."
+
+yu_legacy_5_name:0 "Psychological Virtuoso"
+yu_legacy_5_desc:0 "The pinnacle of the Yu legacy: unparalleled command over perception and emotion. The shinobi can sway entire battles through subtle influence, reading minds, and orchestrating outcomes without the need for physical confrontation."
+
+spirit_magic_legacy_track_name:0 "Rōs H Bloodline Legacy"
+spirit_magic_legacy_track_desc:0 "The Rōs H Bloodline embodies the fusion of shinobi chakra with spiritual energy, granting mastery over Reiryoku and Reiatsu. This unique heritage produces warriors capable of combining ninjutsu with soul-based techniques, manipulating energy, speed, and binding abilities in ways ordinary shinobi cannot."
+
+spirit_magic_legacy_1_name:0 "Spiritual Awareness"
+spirit_magic_legacy_1_desc:0 "The shinobi attains heightened perception of spiritual energy, detecting invisible forces, sensing the presence of other spiritual beings, and perceiving threats beyond normal chakra sensing."
+
+spirit_magic_legacy_2_name:0 "Reiryoku Manipulation"
+spirit_magic_legacy_2_desc:0 "The user learns to channel and control Spiritual Energy, augmenting their techniques with devastating power. Energy blasts, protective barriers, and enhanced weaponry become possible through precise spiritual control."
+
+spirit_magic_legacy_3_name:0 "Reiatsu Pressure Mastery"
+spirit_magic_legacy_3_desc:0 "By harnessing Spiritual Pressure, the shinobi can overwhelm opponents physically and mentally, disrupting chakra flow, immobilizing foes, and asserting dominance in combat through sheer spiritual force."
+
+spirit_magic_legacy_4_name:0 "Hybrid Technique Integration"
+spirit_magic_legacy_4_desc:0 "The shinobi seamlessly combines traditional ninjutsu with spiritual techniques, creating hybrid attacks that merge elemental and soul-based powers, allowing for versatile and unpredictable combat strategies."
+
+spirit_magic_legacy_5_name:0 "Soul Conduit Ascendance"
+spirit_magic_legacy_5_desc:0 "The pinnacle of the Rōs H Bloodline legacy, granting near-complete mastery over Reiryoku and Reiatsu. The user can perform large-scale energy manipulations, control multiple spiritual constructs, and sustain extreme power levels without exhausting their body."
+
+uchiha_legacy_track_name:0 "Uchiha Legacy"
+uchiha_legacy_track_desc:0 "The Uchiha Clan heritage centers around the Sharingan and unparalleled combat prowess. This bloodline is marked by exceptional visual perception, natural talent for fire release, and the emotional depth that fuels their famous dōjutsu."
+
+uchiha_legacy_1_name:0 "Keen Visual Perception"
+uchiha_legacy_1_desc:0 "The shinobi possesses the Uchiha's naturally enhanced visual acuity, allowing them to track fast movements, read subtle body language, and perceive details that ordinary eyes would miss, even without activating the Sharingan."
+
+uchiha_legacy_2_name:0 "Fire Release Expertise"
+uchiha_legacy_2_desc:0 "The shinobi demonstrates exceptional aptitude for fire nature transformation, capable of learning and mastering the Uchiha clan's extensive library of Katon techniques with greater ease and power than ordinary shinobi."
+
+uchiha_legacy_3_name:0 "Clan Secret Techniques"
+uchiha_legacy_3_desc:0 "Access to forbidden Uchiha knowledge and specialized jutsu, including advanced genjutsu, unique taijutsu styles, and the beginnings of understanding the deeper capabilities of the Sharingan that few outside the clan ever witness."
+
+uchiha_legacy_4_name:0 "Elite Combat Prowess"
+uchiha_legacy_4_desc:0 "The shinobi achieves mastery of Uchiha-style combat, combining superior physical abilities with tactical genius and the predictive capabilities of the Sharingan to dominate opponents in close-quarters combat."
+
+uchiha_legacy_5_name:0 "Sharingan Evolution"
+uchiha_legacy_5_desc:0 "The potential for the Sharingan to evolve beyond its basic form awakens, possibly progressing to three tomoe or even the Mangekyō Sharingan through intense emotional experiences, unlocking devastating new visual powers."
+uzumaki_legacy_track_name:1 "Uzumaki"
+uzumaki_legacy_track_desc:0 "Descendants of Asura Ōtsutsuki, the Uzumaki clan possesses immense life force, unparalleled longevity, and mastery of fuinjutsu that made them feared across the shinobi world."
+uzumaki_legacy_1_name:0 "Sealing Arts Prodigy"
+uzumaki_legacy_1_desc:0 "Natural aptitude for understanding complex sealing formulas and manipulating chakra patterns, allowing rapid comprehension of even the most intricate fuinjutsu techniques."
+uzumaki_legacy_2_name:1 "Whirlpool Vitality"
+uzumaki_legacy_2_desc:0 "Manifests the Uzumaki clan's legendary life force with accelerated healing, enhanced chakra reserves, and remarkable stamina that allows continued combat long after others would collapse."
+uzumaki_legacy_3_name:0 "Ancient Uzushiogaku Lore"
+uzumaki_legacy_3_desc:0 "Access to secret techniques and knowledge from the destroyed Village Hidden in Whirlpools, including advanced barrier techniques, cursed seals, and the forbidden arts that made Uzushiogaku renowned."
+uzumaki_legacy_4_name:0 "Adamantine Chains Potential"
+uzumaki_legacy_4_desc:0 "Unlocks the ability to manifest chakra chains capable of restraining tailed beasts and suppressing enormous amounts of chakra, representing the pinnacle of Uzumaki chakra control."
+uzumaki_legacy_5_name:1 "Fuinjutsu Grandmaster"
+uzumaki_legacy_5_desc:0 "Achieves complete mastery over all sealing arts, including space-time ninjutsu, cursed seal implantation, and the creation of techniques that can seal away gods and demons alike."
+
+# Terumī
+terumi_legacy_track_name:1 "Terumī"
+terumi_legacy_track_desc:0 "The Terumī clan of Kirigakure possesses rare kekkei genkai including Lava and Boil Release, combining elemental mastery with strategic brilliance."
+terumi_legacy_1_name:0 "Dual Nature Affinity"
+terumi_legacy_1_desc:0 "Innate talent for simultaneously manipulating two elemental natures, laying the foundation for advanced kekkei genkai and complex elemental combination techniques."
+terumi_legacy_2_name:1 "Volcanic Chakra Control"
+terumi_legacy_2_desc:0 "Exceptional manipulation of fire and earth nature transformations, enabling the creation of corrosive lava techniques that can melt through even the strongest defenses."
+terumi_legacy_3_name:0 "Mist Strategic Doctrine"
+terumi_legacy_3_desc:0 "Mastery of Kirigakure's unique combat strategies and assassination techniques, combining elemental warfare with psychological tactics developed in the Village Hidden in the Mist."
+terumi_legacy_4_name:0 "Boil Release Awakening"
+terumi_legacy_4_desc:0 "Unlocks the ability to mix water and fire chakra to create boiling techniques that dramatically enhance physical capabilities and release devastating steam explosions."
+terumi_legacy_5_name:1 "Kekkei Genkai Perfection"
+terumi_legacy_5_desc:0 "Complete synchronization with both Lava and Boil Release, achieving mastery that allows creation of volcanic constructs and superheated steam capable of challenging Kage-level opponents."
+
+# Ryūdōin
+ryudoin_legacy_track_name:1 "Ryūdōin"
+ryudoin_legacy_track_desc:0 "A clan known for their dragon-themed techniques and warrior philosophy, combining physical prowess with ancient combat wisdom from the era of warring states."
+ryudoin_legacy_1_name:0 "Dragon Style Adaptation"
+ryudoin_legacy_1_desc:0 "Enhanced ability to analyze and adapt to various combat styles mid-battle, utilizing the Ryūdōin clan's unique observational techniques inspired by dragon's wisdom."
+ryudoin_legacy_2_name:1 "Wyrm's Physical Prowess"
+ryudoin_legacy_2_desc:0 "Develops extraordinary physical strength and durability through specialized training methods that emulate the legendary toughness and power of dragons."
+ryudoin_legacy_3_name:0 "Ancient Draconic Lore"
+ryudoin_legacy_3_desc:0 "Access to secret techniques and combat forms inspired by mythical dragons, including breathing exercises that enhance chakra control and unique taijutsu styles."
+ryudoin_legacy_4_name:0 "Dragon Warrior Excellence"
+ryudoin_legacy_4_desc:0 "Mastery of the clan's complete combat system, combining weapon techniques, elemental ninjutsu, and tactical knowledge that made Ryūdōin warriors legendary."
+ryudoin_legacy_5_name:1 "Dragon Sage Potential"
+ryudoin_legacy_5_desc:0 "Unlocks the potential to learn senjutsu through dragon summoning contracts, gaining access to sage transformation and nature energy manipulation."
+
+# Hōzuki
+hozuki_legacy_track_name:1 "Hōzuki"
+hozuki_legacy_track_desc:0 "The Hōzuki clan of Kirigakure possesses the unique Hydrification Technique, allowing them to transform their bodies into water and manipulate liquid forms."
+hozuki_legacy_1_name:0 "Water Nature Expertise"
+hozuki_legacy_1_desc:0 "Exceptional affinity for water release techniques with reduced chakra cost and increased potency, making even basic water techniques formidable weapons."
+hozuki_legacy_2_name:1 "Liquid Body Flexibility"
+hozuki_legacy_2_desc:0 "Develops extraordinary physical flexibility and fluid movement capabilities that allow evasion of attacks and execution of techniques impossible for normal shinobi."
+hozuki_legacy_3_name:0 "Hydration Technique Basics"
+hozuki_legacy_3_desc:0 "Initial mastery of the clan's signature ability to liquefy body parts, providing resistance to physical attacks and enabling unique offensive and defensive capabilities."
+hozuki_legacy_4_name:0 "Mist Combat Specialist"
+hozuki_legacy_4_desc:0 "Complete integration of hydration abilities with Kirigakure's silent killing techniques, creating a combat style that utilizes mist, water, and liquid transformation seamlessly."
+hozuki_legacy_5_name:1 "Perfect Hydrification"
+hozuki_legacy_5_desc:0 "Achieves complete mastery over the Hydrification Technique, allowing full body transformation into water that is immune to most physical attacks and can reform from any injury."
+
+# Yamanaka
+yamanaka_legacy_track_name:1 "Yamanaka"
+yamanaka_legacy_track_desc:0 "The Yamanaka clan specializes in mind-based techniques, sensory abilities, and telepathic communication that make them invaluable for intelligence gathering and coordination."
+yamanaka_legacy_1_name:0 "Mental Fortitude Training"
+yamanaka_legacy_1_desc:0 "Develops exceptional mental resilience through clan meditation techniques, providing strong resistance to genjutsu and psychological warfare tactics."
+yamanaka_legacy_2_name:1 "Mind Transmission Affinity"
+yamanaka_legacy_2_desc:0 "Natural talent for the clan's signature Mind Body Transmission Technique, allowing telepathic communication and initial forays into mind exploration and control."
+yamanaka_legacy_3_name:0 "Sensory Art Expansion"
+yamanaka_legacy_3_desc:0 "Mastery of advanced sensory techniques that can detect chakra signatures over great distances and analyze opponent's techniques and intentions through chakra reading."
+yamanaka_legacy_4_name:0 "Elite Interrogation Specialist"
+yamanaka_legacy_4_desc:0 "Complete proficiency in mind invasion techniques, memory extraction, and psychological profiling that make Yamanaka shinobi the premier intelligence operatives."
+yamanaka_legacy_5_name:1 "Mind Destruction Mastery"
+yamanaka_legacy_5_desc:0 "Unlocks the most forbidden of Yamanaka techniques, including the ability to completely destroy opponents' minds or temporarily seize control of multiple targets simultaneously."
+# Guren - Crystal Release Kekkei Genkai
+guren_legacy_track_name:1 "Crystal Release Mastery"
+guren_legacy_track_desc:0 "The rare and beautiful Crystal Release kekkei genkai allows manipulation of crystalline structures for both offensive and defensive purposes, creating shimmering constructs that can trap enemies or form devastating projectiles with diamond-like hardness."
+
+guren_legacy_1_name:0 "Crystalline Affinity"
+guren_legacy_1_desc:0 "Natural talent for earth and water nature transformations that form the foundation of Crystal Release, enabling early manipulation of mineral structures and basic crystal formation techniques that few shinobi can achieve without this bloodline limit."
+
+guren_legacy_2_name:1 "Crystal Control Prowess"
+guren_legacy_2_desc:0 "Exceptional control over crystal creation and manipulation allows formation of complex crystalline structures for defense and offense, creating barriers that can deflect even chakra-enhanced weapons and projectiles with razor-sharp edges."
+
+guren_legacy_3_name:0 "Advanced Crystalline Expertise"
+guren_legacy_3_desc:0 "Mastery of complex crystal techniques including multi-faceted structures and crystalline mirrors that can reflect attacks, demonstrating the versatile nature of this rare kekkei genkai that combines earth and water natures into something entirely new."
+
+guren_legacy_4_name:0 "Elite Crystal Specialist"
+guren_legacy_4_desc:0 "Advanced proficiency in all crystal-based combat arts including rapid crystallization of the environment and creation of elaborate crystal traps that can immobilize opponents while maintaining perfect control over the crystalline formations."
+
+guren_legacy_5_name:1 "Perfect Crystal Release"
+guren_legacy_5_desc:0 "Complete mastery over the Crystal Release kekkei genkai allowing creation of enormous crystalline dragons, impenetrable diamond fortresses, and the ability to manipulate existing crystal structures in the environment with flawless precision and devastating effect."
+
+# Kurotsuchi - Lava Release Kekkei Genkai
+kurotsuchi_legacy_track_name:1 "Lava Release Heritage"
+kurotsuchi_legacy_track_desc:0 "The powerful Lava Release kekkei genkai combines earth and fire natures to create molten rock techniques that can melt through defenses and overwhelm opponents with devastating area-of-effect attacks that few can withstand."
+
+kurotsuchi_legacy_1_name:0 "Earth Nature Adaptation"
+kurotsuchi_legacy_1_desc:0 "Enhanced ability with earth-based techniques and environments provides the foundational stability needed for Lava Release, allowing superior manipulation of rock and mineral formations that form the basis of this kekkei genkai."
+
+kurotsuchi_legacy_2_name:1 "Volcanic Resilience"
+kurotsuchi_legacy_2_desc:0 "Exceptional physical resilience and earth manipulation skills enable handling of extreme temperatures and pressures required for lava techniques, developing the toughness needed to work with molten rock without injury."
+
+kurotsuchi_legacy_3_name:0 "Strategic Volcanic Thinking"
+kurotsuchi_legacy_3_desc:0 "Advanced tactical planning and battlefield analysis capabilities specific to lava techniques, allowing optimal positioning and timing for maximum effect of area denial and environmental manipulation that lava release provides."
+
+kurotsuchi_legacy_4_name:0 "Elite Geothermal Specialist"
+kurotsuchi_legacy_4_desc:0 "Mastery of advanced earth and lava techniques including volcanic rock formation, magma flow control, and the creation of temporary volcanic terrain that can transform any battlefield into advantageous conditions."
+
+kurotsuchi_legacy_5_name:1 "Perfect Lava Release"
+kurotsuchi_legacy_5_desc:0 "Perfect control over Lava Release kekkei genkai allowing creation of volcanic eruptions, lava tsunamis, and precise manipulation of molten rock that can be shaped into weapons or barriers with cataclysmic destructive potential."
+
+# Aburame - Insect Manipulation
+aburame_legacy_track_name:1 "Aburame Symbiosis"
+aburame_legacy_track_desc:0 "The Aburame clan's unique symbiotic relationship with specially bred insects allows them to wield devastating insect-based techniques for reconnaissance, combat, and chakra absorption that make them formidable and versatile shinobi."
+
+aburame_legacy_1_name:0 "Insect Communication Affinity"
+aburame_legacy_1_desc:0 "Natural connection with insect-based techniques through initial symbiosis with kikaichū, enabling basic communication with the hive and understanding of insect behavior patterns that form the foundation of Aburame techniques."
+
+aburame_legacy_2_name:1 "Hive Coordination Strength"
+aburame_legacy_2_desc:0 "Exceptional control over insect colonies and coordination allows deployment of insects for both offensive and defensive purposes, using them as living weapons that can drain chakra or deliver venomous attacks with precision."
+
+aburame_legacy_3_name:0 "Entomological Specialization"
+aburame_legacy_3_desc:0 "Mastery of insect biology and specialized techniques including breeding of different insect varieties for specific purposes, from tracking to combat, demonstrating deep understanding of the clan's symbiotic partners."
+
+aburame_legacy_4_name:0 "Elite Hive Commander"
+aburame_legacy_4_desc:0 "Advanced proficiency in all insect-based combat arts including mass insect deployment, chakra absorption on a large scale, and using insects for complex reconnaissance missions that provide unparalleled battlefield intelligence."
+
+aburame_legacy_5_name:1 "Perfect Insect Symbiosis"
+aburame_legacy_5_desc:0 "Perfect symbiosis and control over all insect techniques allowing simultaneous management of multiple insect types, massive swarms that can obscure vision and drain chakra rapidly, and even using insects for medical purposes or communication across great distances."
+
+# Kaguya - Shikotsumyaku Kekkei Genkai
+kaguya_legacy_track_name:1 "Dead Bone Pulse"
+kaguya_legacy_track_desc:0 "The Kaguya clan's terrifying Shikotsumyaku kekkei genkai allows manipulation of their own skeletal structure to create deadly bone weapons and defenses, making them close-quarters combat specialists with unparalleled offensive capabilities."
+
+kaguya_legacy_1_name:0 "Osseous Affinity"
+kaguya_legacy_1_desc:0 "Natural talent for bone-based techniques and manipulation begins with enhanced bone density and the ability to partially manipulate skeletal structure for basic defensive purposes and minor weapon formation."
+
+kaguya_legacy_2_name:1 "Skeletal Reinforcement"
+kaguya_legacy_2_desc:0 "Exceptional bone density and structural reinforcement enables withstanding powerful impacts and creating basic bone weapons like blades and projectiles from their own skeleton without significant pain or injury."
+
+kaguya_legacy_3_name:0 "Combat Prodigy Development"
+kaguya_legacy_3_desc:0 "Mastery of close-quarters bone weapon techniques including complex blade formations, projectile bones, and defensive bone structures that make them nearly impervious to conventional weapons in hand-to-hand combat."
+
+kaguya_legacy_4_name:0 "Elite Bone Warrior"
+kaguya_legacy_4_desc:0 "Advanced proficiency in all bone-based combat arts including rapid bone growth, creation of elaborate weapon systems, and using skeletal manipulation for enhanced mobility and defensive capabilities that make them terrifying opponents."
+
+kaguya_legacy_5_name:1 "Perfect Shikotsumyaku"
+kaguya_legacy_5_desc:0 "Perfect control over the Dead Bone Pulse kekkei genkai allowing creation of massive bone forests, impenetrable bone armor, and devastating area-of-effect attacks that can slaughter entire squads of enemy shinobi with brutal efficiency."
+
+# Fūma - Weapon Specialist Clan
+fuma_legacy_track_name:1 "Fūma Weapon Arts"
+fuma_legacy_track_desc:0 "The Fūma clan specializes in weapon techniques and tactical prowess, mastering an extensive array of traditional and specialized weapons that make them versatile combatants capable of adapting to any battlefield situation with deadly precision."
+
+fuma_legacy_1_name:0 "Weapon Technique Affinity"
+fuma_legacy_1_desc:0 "Natural talent for weapon techniques and manipulation allows rapid mastery of basic shurikenjutsu, kenjutsu, and other weapon arts that form the foundation of the Fūma clan's distinctive combat style and tactical approach."
+
+fuma_legacy_2_name:1 "Strategic Combat Strength"
+fuma_legacy_2_desc:0 "Exceptional tactical planning and combat analysis capabilities enable optimal weapon selection and deployment for any situation, combining traditional weapons with strategic thinking to create overwhelming advantages on the battlefield."
+
+fuma_legacy_3_name:0 "Tactical Weapons Expertise"
+fuma_legacy_3_desc:0 "Mastery of complex combat strategies and formations using specialized Fūma clan weapons including the legendary Fūma Shuriken and other unique implements designed for specific tactical applications and surprise attacks."
+
+fuma_legacy_4_name:0 "Elite Weapons Specialist"
+fuma_legacy_4_desc:0 "Advanced proficiency in all weapon-based combat arts including combination attacks, weapon traps, and the ability to use any available object as a weapon with deadly efficiency that characterizes Fūma clan warriors."
+
+fuma_legacy_5_name:1 "Weapon Grandmastery"
+fuma_legacy_5_desc:0 "Perfect mastery of all weapons and combat strategies allowing seamless integration of weapon techniques with ninjutsu and taijutsu, creating a complete combat system that makes Fūma shinobi among the most versatile and dangerous fighters."
+
+# Yuki - Ice Release Kekkei Genkai
+yuki_legacy_track_name:1 "Ice Release Legacy"
+yuki_legacy_track_desc:0 "The Yuki clan's Ice Release kekkei genkai combines water and wind natures to create freezing techniques that can control the battlefield, create defensive structures, and unleash devastating ice-based attacks with precision and overwhelming force."
+
+yuki_legacy_1_name:0 "Cryogenic Affinity"
+yuki_legacy_1_desc:0 "Natural talent for ice-based techniques and manipulation begins with enhanced control over water and wind natures, allowing basic freezing techniques and simple ice formation that demonstrates early mastery of this rare bloodline limit."
+
+yuki_legacy_2_name:1 "Glacial Strength"
+yuki_legacy_2_desc:0 "Exceptional control over ice creation and temperature manipulation enables formation of complex ice structures and the ability to freeze opponents or terrain with increasing precision and scale, showing advanced development of the kekkei genkai."
+
+yuki_legacy_3_name:0 "Cryogenic Knowledge Mastery"
+yuki_legacy_3_desc:0 "Mastery of advanced ice techniques and structures including mirror ice formations, ice projectiles, and environmental manipulation that can transform any battlefield into a glacial landscape advantageous to the Ice Release user."
+
+yuki_legacy_4_name:0 "Elite Cryomancer"
+yuki_legacy_4_desc:0 "Advanced proficiency in all ice-based combat arts including rapid freezing of large areas, creation of elaborate ice constructs, and using temperature manipulation to disrupt enemy techniques and movement with flawless control."
+
+yuki_legacy_5_name:1 "Perfect Ice Release"
+yuki_legacy_5_desc:0 "Perfect control over Ice Release kekkei genkai allowing creation of massive ice dragons, impenetrable glacial fortresses, and absolute zero techniques that can freeze even chakra itself, representing the pinnacle of this rare and powerful bloodline limit."
+# Nara
+nara_legacy_track_name:1 "Nara Shadow Arts"
+nara_legacy_track_desc:0 "The Nara clan specializes in shadow manipulation techniques that allow them to control and restrain opponents through their unique kekkei genkai, making them master strategists and tactical geniuses who can turn the tide of battle through superior planning and execution."
+nara_legacy_1_name:0 "Shadow Binding Affinity"
+nara_legacy_1_desc:0 "Natural talent for understanding and manipulating shadows through chakra, demonstrating early aptitude for the clan's signature techniques that form the foundation of their strategic combat style and intelligence gathering capabilities."
+nara_legacy_2_name:1 "Tactical Analysis Prowess"
+nara_legacy_2_desc:0 "Exceptional ability to analyze battlefield conditions and predict opponent movements, combining shadow techniques with strategic thinking that has made the Nara clan invaluable advisors and commanders throughout Konoha's history."
+nara_legacy_3_name:0 "Shadow Possession Mastery"
+nara_legacy_3_desc:0 "Mastery of the Shadow Imitation Technique allowing control over multiple targets simultaneously, demonstrating the advanced chakra control and strategic application that defines Nara combat effectiveness in team-based operations."
+nara_legacy_4_name:0 "Elite Shadow Strategist"
+nara_legacy_4_desc:0 "Advanced proficiency in all shadow-based arts including complex battlefield manipulation, area denial tactics, and coordinated team strategies that exploit the full potential of shadow techniques for both combat and intelligence purposes."
+nara_legacy_5_name:1 "Shadow Prodigy Excellence"
+nara_legacy_5_desc:0 "Perfect control over shadow manipulation allowing creation of complex shadow constructs, simultaneous control of numerous opponents, and integration of shadow techniques with other ninja arts to create unbeatable strategic advantages."
+
+# Akimichi
+akimichi_legacy_track_name:1 "Akimichi Caloric Arts"
+akimichi_legacy_track_desc:0 "The Akimichi clan masters the unique ability to convert calories into chakra and manipulate their body size, making them formidable close-range combatants with incredible physical power and endurance that can overwhelm opponents through sheer mass and strength."
+akimichi_legacy_1_name:0 "Caloric Conversion Aptitude"
+akimichi_legacy_1_desc:0 "Natural ability to efficiently convert consumed calories into chakra energy, demonstrating the foundational skill that allows Akimichi clan members to perform their signature size-manipulation techniques and maintain enormous chakra reserves for extended combat."
+akimichi_legacy_2_name:1 "Partial Expansion Technique"
+akimichi_legacy_2_desc:0 "Exceptional control over selective body part expansion, allowing strategic enlargement of limbs for powerful strikes or defensive capabilities while maintaining mobility and precision in close-quarters combat situations that favor their unique fighting style."
+akimichi_legacy_3_name:0 "Human Boulder Mastery"
+akimichi_legacy_3_desc:0 "Mastery of the Human Boulder technique and other advanced size manipulation arts, enabling rapid transformation into devastating rolling attacks that can break through defenses and create openings for team combinations with other Konoha clans."
+akimichi_legacy_4_name:0 "Elite Body Expansion Specialist"
+akimichi_legacy_4_desc:0 "Advanced proficiency in all caloric conversion and size manipulation techniques, including the ability to maintain expanded forms for extended periods and utilize multi-stage transformations that maximize combat effectiveness while managing chakra consumption."
+akimichi_legacy_5_name:1 "Butterfly Mode Potential"
+akimichi_legacy_5_desc:0 "Unlocks the potential for Butterfly Mode transformation, representing the pinnacle of Akimichi techniques that releases all caloric energy at once for overwhelming speed and power while maintaining perfect control over the immense physical and chakra forces involved."
+
+# Inuzuka
+inuzuka_legacy_track_name:1 "Inuzuka Beast Arts"
+inuzuka_legacy_track_desc:0 "The Inuzuka clan forms deep bonds with canine partners, developing unique ninja techniques that combine animal companionship with enhanced sensory abilities, tracking prowess, and coordinated combat styles that make them exceptional hunters and frontline fighters."
+inuzuka_legacy_1_name:0 "Canine Bond Affinity"
+inuzuka_legacy_1_desc:0 "Natural ability to form deep connections with ninken partners, demonstrating early aptitude for the telepathic communication and coordinated movement that forms the foundation of all Inuzuka clan techniques and combat effectiveness."
+inuzuka_legacy_2_name:1 "Enhanced Sensory Perception"
+inuzuka_legacy_2_desc:0 "Exceptional development of olfactory and auditory senses allowing superior tracking capabilities, enemy detection through scent, and environmental awareness that makes Inuzuka shinobi invaluable for reconnaissance and pursuit missions."
+inuzuka_legacy_3_name:0 "Beast Mimicry Mastery"
+inuzuka_legacy_3_desc:0 "Mastery of Fang Over Fang techniques and other animal-style combat forms, enabling perfect synchronization with canine partners to create devastating spinning attacks and coordinated assault patterns that overwhelm opponents through speed and ferocity."
+inuzuka_legacy_4_name:0 "Elite Hunter Specialist"
+inuzuka_legacy_4_desc:0 "Advanced proficiency in all beast-based combat arts including complex pack tactics, scent-based deception techniques, and the ability to coordinate multiple canine partners simultaneously for maximum battlefield control and tracking efficiency."
+inuzuka_legacy_5_name:1 "Perfect Beast Harmony"
+inuzuka_legacy_5_desc:0 "Achieves perfect synchronization with canine partners, enabling seamless integration of human and animal techniques, shared sensory perception, and the development of new combination attacks that represent the pinnacle of Inuzuka combat prowess."
+
+# Kurama
+kurama_legacy_track_name:1 "Kurama Illusion Arts"
+kurama_legacy_track_desc:0 "The Kurama clan specializes in advanced genjutsu techniques and spiritual energy manipulation, creating illusions so powerful they can affect the physical world and manipulate reality through superior mental control and chakra refinement that few can resist or detect."
+kurama_legacy_1_name:0 "Genjutsu Affinity"
+kurama_legacy_1_desc:0 "Natural talent for illusion techniques and chakra manipulation, demonstrating early aptitude for creating convincing sensory deceptions and subtle mental influences that form the foundation of Kurama clan's renowned genjutsu prowess."
+kurama_legacy_2_name:1 "Spiritual Energy Control"
+kurama_legacy_2_desc:0 "Exceptional ability to manipulate spiritual energy for enhanced genjutsu potency, allowing creation of illusions that can affect multiple senses simultaneously and penetrate even trained shinobi's mental defenses through refined chakra control techniques."
+kurama_legacy_3_name:0 "Reality Distortion Mastery"
+kurama_legacy_3_desc:0 "Mastery of advanced genjutsu that blur the line between illusion and reality, enabling techniques that can create physical sensations, environmental manipulation, and prolonged mental confinement that challenges even master genjutsu breakers."
+kurama_legacy_4_name:0 "Elite Illusion Specialist"
+kurama_legacy_4_desc:0 "Advanced proficiency in all genjutsu arts including area-effect illusions, complex layered deceptions, and techniques that can manipulate memory and perception on a scale that makes Kurama shinobi feared for their psychological warfare capabilities."
+kurama_legacy_5_name:1 "Perfect Illusion Prodigy"
+kurama_legacy_5_desc:0 "Achieves perfect mastery over genjutsu arts, enabling creation of illusions indistinguishable from reality, simultaneous control over multiple targets' perceptions, and techniques that can permanently alter sensory perception and cognitive functions."
+
+# Tsuchigumo
+tsuchigumo_legacy_track_name:1 "Tsuchigumo Trap Arts"
+tsuchigumo_legacy_track_desc:0 "The Tsuchigumo clan masters intricate trap systems and binding techniques utilizing chakra threads and web-like formations, creating complex defensive networks and capture methods that can immobilize opponents and control battlefield movement through superior preparation and tactical placement."
+tsuchigumo_legacy_1_name:0 "Trap Design Aptitude"
+tsuchigumo_legacy_1_desc:0 "Natural talent for understanding mechanical and chakra-based trap mechanisms, demonstrating early aptitude for creating simple yet effective containment and detection systems that form the foundation of Tsuchigumo clan's strategic approach to combat."
+tsuchigumo_legacy_2_name:1 "Chakra Thread Manipulation"
+tsuchigumo_legacy_2_desc:0 "Exceptional control over chakra threads and web formations, allowing creation of complex binding networks that can restrain opponents, detect movement, and create environmental advantages through invisible chakra structures."
+tsuchigumo_legacy_3_name:0 "Web Field Mastery"
+tsuchigumo_legacy_3_desc:0 "Mastery of area denial and capture techniques using chakra webs and trap systems, enabling creation of defensive perimeters, coordinated trap activation, and complex nesting patterns that can immobilize multiple targets simultaneously."
+tsuchigumo_legacy_4_name:0 "Elite Trap Specialist"
+tsuchigumo_legacy_4_desc:0 "Advanced proficiency in all trap-based arts including rapid deployment systems, combination traps with elemental techniques, and the ability to create elaborate defensive networks that can protect entire areas from intrusion."
+tsuchigumo_legacy_5_name:1 "Perfect Trap Prodigy"
+tsuchigumo_legacy_5_desc:0 "Achieves perfect mastery over trap techniques, enabling creation of undetectable chakra networks, instantaneous trap deployment, and complex systems that can adapt to opponent countermeasures while maintaining perfect control over the battlefield."
+
+# Kazekage
+kazekage_legacy_track_name:1 "Kazekage Lineage Arts"
+kazekage_legacy_track_desc:0 "The Kazekage lineage represents the pinnacle of wind and sand manipulation techniques, combining leadership prowess with devastating elemental control that has produced some of the strongest shinobi in Sunagakure's history and defined the village's military strength for generations."
+kazekage_legacy_1_name:0 "Wind Nature Affinity"
+kazekage_legacy_1_desc:0 "Natural talent for wind nature transformation and sand manipulation, demonstrating early aptitude for the elemental techniques that form the foundation of Sunagakure's combat style and the Kazekage lineage's renowned battlefield control capabilities."
+kazekage_legacy_2_name:1 "Sand Control Prowess"
+kazekage_legacy_2_desc:0 "Exceptional ability to manipulate sand and dust particles through wind release and chakra control, allowing creation of defensive barriers, projectile weapons, and sensory extensions that make desert environments into personal weapons."
+kazekage_legacy_3_name:0 "Desert Tactics Mastery"
+kazekage_legacy_3_desc:0 "Mastery of desert warfare and sand-based techniques including the ability to create massive sand formations, control battlefield terrain, and utilize environmental advantages that have made Kazekage lineage shinobi legendary for their defensive capabilities."
+kazekage_legacy_4_name:0 "Elite Sand Specialist"
+kazekage_legacy_4_desc:0 "Advanced proficiency in all sand manipulation arts including magnetic release applications, desert adaptation techniques, and the ability to control enormous volumes of sand for both offensive power and protective functions."
+kazekage_legacy_5_name:1 "Gold Dust Potential"
+kazekage_legacy_5_desc:0 "Unlocks the potential for Gold Dust manipulation and other advanced magnetic release techniques, representing the pinnacle of Kazekage arts that combines overwhelming offensive power with impervious defense through perfect control over mineral particles."
+kamizuru_legacy_track_name:1 "Kamizuru Insect Arts"
+kamizuru_legacy_track_desc:0 "The Kamizuru clan specializes in bee manipulation techniques, utilizing explosive insects and coordinated swarm tactics that make them masters of biological warfare and area denial strategies unique to Iwagakure's combat doctrines."
+kamizuru_legacy_1_name:0 "Insect Communication"
+kamizuru_legacy_1_desc:0 "Natural ability to communicate with and command various bee species, forming the foundation for the clan's unique hive-based combat techniques and explosive insect coordination that defines their warfare style."
+kamizuru_legacy_2_name:1 "Hive Coordination"
+kamizuru_legacy_2_desc:0 "Exceptional control over synchronized insect attacks, allowing precise deployment of explosive bees and specialized insects in complex tactical formations that can overwhelm opponents through coordinated swarm assaults."
+kamizuru_legacy_3_name:0 "Earth-Insect Fusion"
+kamizuru_legacy_3_desc:0 "Mastery of combining earth release techniques with insect manipulation, creating hidden hives within rock formations and launching surprise attacks from underground that exploit the synergy between geological and biological warfare."
+kamizuru_legacy_4_name:0 "Elite Apiarist"
+kamizuru_legacy_4_desc:0 "Complete proficiency in all insect-based warfare techniques including breeding specialized combat insects and deploying them in coordinated swarm tactics that can control large areas of the battlefield through persistent insect presence."
+kamizuru_legacy_5_name:1 "Explosive Swarm Mastery"
+kamizuru_legacy_5_desc:0 "Perfect control over the clan's signature explosive bee techniques, capable of directing massive swarms that can devastate entire battlefields with precision detonations and create impenetrable insect-based defensive perimeters."
+
+# Fūma
+fuma_legacy_track_name:1 "Fūma Weapon Arts"
+fuma_legacy_track_desc:0 "The Fūma clan masters specialized weapon techniques and unique ninja tool craftsmanship, particularly their signature giant shuriken and modified weapons that make them versatile combatants capable of adapting to any battlefield situation."
+fuma_legacy_1_name:0 "Weapon Affinity"
+fuma_legacy_1_desc:0 "Natural talent for understanding and utilizing various ninja tools and weapons, with particular emphasis on thrown weapons and their aerodynamic properties that form the foundation of Fūma combat effectiveness."
+fuma_legacy_2_name:1 "Giant Shuriken Expertise"
+fuma_legacy_2_desc:0 "Exceptional skill with the clan's signature oversized shuriken, mastering complex throwing techniques that can alter trajectory mid-flight and penetrate defenses with the unique cutting power of Fūma-crafted weapons."
+fuma_legacy_3_name:0 "Weapon Craftsmanship"
+fuma_legacy_3_desc:0 "Mastery of creating and customizing specialized ninja tools including poisoned weapons, collapsible equipment, and uniquely designed throwing implements that give Fūma shinobi their distinctive tactical versatility."
+fuma_legacy_4_name:0 "Elite Armorer"
+fuma_legacy_4_desc:0 "Complete proficiency in all aspects of weapon-based combat, from creating custom tools to employing them in complex tactical scenarios against multiple opponents while maintaining perfect weapon control and precision."
+fuma_legacy_5_name:1 "Weapon Grandmaster"
+fuma_legacy_5_desc:0 "Perfect mastery of weapon techniques allowing use of any tool with lethal precision and creation of new weapon designs that revolutionize shinobi warfare through innovative applications of traditional and modern armaments."
+
+# Hoshigaki
+hoshigaki_legacy_track_name:1 "Hoshigaki Marine Arts"
+hoshigaki_legacy_track_desc:0 "The Hoshigaki clan embodies aquatic combat prowess and shark-like traits, mastering water-based techniques and close-quarters combat that make them terrifying opponents in marine environments and brutal close-range specialists."
+hoshigaki_legacy_1_name:0 "Water Adaptation"
+hoshigaki_legacy_1_desc:0 "Natural talent for water-based techniques and aquatic environments, demonstrating superior performance in underwater combat and rapid mastery of suitonjutsu that forms the basis of their distinctive combat style."
+hoshigaki_legacy_2_name:1 "Shark Strength"
+hoshigaki_legacy_2_desc:0 "Exceptional physical prowess and aquatic combat capabilities, developing the powerful jaw strength and swimming speed that make Hoshigaki shinobi fearsome close-quarters fighters in both water and land engagements."
+hoshigaki_legacy_3_name:0 "Aqua Mastery"
+hoshigaki_legacy_3_desc:0 "Mastery of advanced water combat techniques including pressure manipulation, underwater mobility, and specialized taijutsu styles that exploit the unique properties of aquatic environments for maximum combat effectiveness."
+hoshigaki_legacy_4_name:0 "Elite Marine Combatant"
+hoshigaki_legacy_4_desc:0 "Advanced proficiency in all aquatic combat arts including deep-water operations, marine ambush tactics, and techniques that can control water pressure and currents to create advantages in any combat situation."
+hoshigaki_legacy_5_name:1 "Marine Dominance"
+hoshigaki_legacy_5_desc:0 "Perfect mastery of water combat and shark-based techniques, enabling complete domination of aquatic environments and the ability to summon water even in dry locations to create optimal fighting conditions."
+
+# Yūhi
+yuhi_legacy_track_name:1 "Yūhi Sensory Arts"
+yuhi_legacy_track_desc:0 "The Yūhi clan specializes in sensory abilities and genjutsu detection, developing keen perception and analytical skills that make them exceptional scouts, strategists, and counter-intelligence operatives for Konoha's security forces."
+yuhi_legacy_1_name:0 "Sensory Affinity"
+yuhi_legacy_1_desc:0 "Natural talent for sensory techniques and environmental awareness, demonstrating early aptitude for detecting chakra signatures and analyzing battlefield conditions that form the foundation of Yūhi reconnaissance capabilities."
+yuhi_legacy_2_name:1 "Combat Analysis"
+yuhi_legacy_2_desc:0 "Exceptional battlefield awareness and analytical capabilities, allowing rapid assessment of enemy techniques, identification of weaknesses, and formulation of effective counter-strategies based on precise observational skills."
+yuhi_legacy_3_name:0 "Genjutsu Detection"
+yuhi_legacy_3_desc:0 "Mastery of identifying and countering illusion techniques, developing the keen perception necessary to detect even the most subtle genjutsu and protect allies from sensory manipulation and psychological attacks."
+yuhi_legacy_4_name:0 "Elite Scout"
+yuhi_legacy_4_desc:0 "Advanced proficiency in all sensory and analytical arts including long-range detection, pattern recognition, and intelligence gathering that make Yūhi shinobi invaluable for reconnaissance and security operations."
+yuhi_legacy_5_name:1 "Perfect Perception"
+yuhi_legacy_5_desc:0 "Perfect mastery of sensory techniques allowing simultaneous monitoring of multiple combatants, instant threat assessment, and the ability to detect even the most carefully concealed presences or techniques."
+
+# Hatake
+hatake_legacy_track_name:1 "Hatake Combat Arts"
+hatake_legacy_track_desc:0 "The Hatake clan embodies versatile combat mastery and tactical brilliance, producing shinobi who excel in multiple disciplines and adapt quickly to any combat situation through superior skill analysis and execution."
+hatake_legacy_1_name:0 "Combat Adaptation"
+hatake_legacy_1_desc:0 "Natural talent for diverse combat techniques and rapid skill acquisition, demonstrating the ability to quickly analyze and replicate opponent's moves that forms the foundation of Hatake versatility."
+hatake_legacy_2_name:1 "Tactical Proficiency"
+hatake_legacy_2_desc:0 "Exceptional proficiency in multiple combat disciplines including ninjutsu, taijutsu, and weapon arts, allowing seamless transition between fighting styles to exploit enemy weaknesses effectively."
+hatake_legacy_3_name:0 "Strategic Analysis"
+hatake_legacy_3_desc:0 "Mastery of combat strategy and technique analysis, enabling quick assessment of battlefield dynamics and optimal application of skills to overcome numerically or technically superior opponents."
+hatake_legacy_4_name:0 "Elite Combatant"
+hatake_legacy_4_desc:0 "Advanced proficiency in all combat arts and tactics including integration of multiple disciplines, creation of combination techniques, and adaptation to unconventional warfare scenarios."
+hatake_legacy_5_name:1 "Combat Genius"
+hatake_legacy_5_desc:0 "Perfect mastery of versatile combat techniques allowing instantaneous analysis and countering of any fighting style, creation of new techniques mid-battle, and flawless execution under any combat conditions."
+
+# Daimon
+daimon_legacy_track_name:1 "Daimon Strategic Arts"
+daimon_legacy_track_desc:0 "The Daimon clan specializes in strategic planning and tactical warfare, developing brilliant military minds capable of complex battle analysis and large-scale operation coordination that can turn the tide of entire conflicts."
+daimon_legacy_1_name:0 "Strategic Thinking"
+daimon_legacy_1_desc:0 "Natural talent for strategic planning and tactical analysis, demonstrating early aptitude for assessing battlefield conditions and formulating effective combat strategies that maximize available resources."
+daimon_legacy_2_name:1 "Analytical Prowess"
+daimon_legacy_2_desc:0 "Exceptional analytical and tactical abilities allowing quick processing of complex combat information, prediction of enemy movements, and development of counter-strategies that exploit opponent vulnerabilities."
+daimon_legacy_3_name:0 "Battlefield Insight"
+daimon_legacy_3_desc:0 "Mastery of complex military strategy and intelligence analysis, enabling command of large-scale operations and coordination of multiple units with precise timing and resource management."
+daimon_legacy_4_name:0 "Elite Strategist"
+daimon_legacy_4_desc:0 "Advanced proficiency in strategic arts and leadership including war planning, resource allocation, and tactical innovation that can overcome even the most challenging military situations."
+daimon_legacy_5_name:1 "Strategic Mastermind"
+daimon_legacy_5_desc:0 "Perfect mastery of all strategic and analytical techniques allowing development of unbeatable battle plans, anticipation of enemy strategies generations ahead, and coordination of complex multi-front operations."
+# Ichinose
+ichinose_legacy_track_name:1 "Ichinose Academic Arts"
+ichinose_legacy_track_desc:0 "The Ichinose clan specializes in scholarly pursuits and intellectual warfare, developing advanced analytical capabilities and research techniques that make them invaluable for code-breaking, strategy formulation, and technological innovation in service of their village."
+ichinose_legacy_1_name:0 "Academic Aptitude"
+ichinose_legacy_1_desc:0 "Demonstrates exceptional capacity for rapid knowledge acquisition and information analysis, showing early talent for deciphering complex scrolls and understanding advanced shinobi theories that form the foundation of Ichinose intellectual prowess."
+ichinose_legacy_2_name:1 "Research Excellence"
+ichinose_legacy_2_desc:0 "Develops superior research methodologies and analytical capabilities, enabling comprehensive study of enemy techniques, historical battle patterns, and technological innovations that can be applied to modern shinobi warfare."
+ichinose_legacy_3_name:0 "Strategic Scholarship"
+ichinose_legacy_3_desc:0 "Mastery of academic warfare including cryptanalysis, tactical theory development, and intelligence synthesis that allows creation of comprehensive battle plans and counter-strategies based on deep historical understanding."
+ichinose_legacy_4_name:0 "Elite Academic"
+ichinose_legacy_4_desc:0 "Advanced proficiency in all scholarly arts including advanced cryptography, historical pattern recognition, and technological innovation that makes Ichinose shinobi invaluable for village security and strategic planning divisions."
+ichinose_legacy_5_name:1 "Academic Grandmaster"
+ichinose_legacy_5_desc:0 "Perfect mastery of knowledge and intellectual pursuits enabling revolutionary advancements in shinobi technology, decryption of even the most complex codes, and development of strategies that can anticipate enemy movements years in advance."
+
+# Reiji
+reiji_legacy_track_name:1 "Reiji Analytical Arts"
+reiji_legacy_track_desc:0 "The Reiji clan combines superior analytical skills with combat prowess, developing shinobi who can assess battlefield situations with unparalleled precision and adapt their techniques in real-time to counter any opponent's strategy effectively."
+reiji_legacy_1_name:0 "Combat Adaptation"
+reiji_legacy_1_desc:0 "Natural talent for adapting fighting styles to diverse combat situations and environments, demonstrating early ability to analyze opponent techniques and modify personal tactics for maximum effectiveness in various battle conditions."
+reiji_legacy_2_name:1 "Strategic Combat Prowess"
+reiji_legacy_2_desc:0 "Exceptional integration of physical combat skills with analytical thinking, allowing simultaneous execution of techniques while assessing battlefield dynamics and identifying opponent weaknesses for strategic exploitation."
+reiji_legacy_3_name:0 "Tactical Assessment"
+reiji_legacy_3_desc:0 "Mastery of real-time battlefield analysis and tactical assessment, enabling rapid identification of enemy patterns, prediction of attack sequences, and development of effective countermeasures during active combat engagements."
+reiji_legacy_4_name:0 "Elite Combat Analyst"
+reiji_legacy_4_desc:0 "Advanced proficiency in strategic combat leadership and analytical warfare, capable of directing team movements while simultaneously processing complex battle information and adapting overall strategy to changing combat conditions."
+reiji_legacy_5_name:1 "Combat Strategy Prodigy"
+reiji_legacy_5_desc:0 "Perfect mastery of combat strategy and analytical warfare enabling instantaneous processing of battle information, prediction of enemy tactics multiple moves ahead, and flawless execution of complex multi-layered combat strategies."
+
+# Watari
+watari_legacy_track_name:1 "Watari Versatile Arts"
+watari_legacy_track_desc:0 "The Watari clan embodies the perfect fusion of intellectual prowess and combat mastery, producing shinobi who can apply analytical thinking to martial arts and develop innovative techniques that combine strategic brilliance with practical execution."
+watari_legacy_1_name:0 "Versatile Adaptation"
+watari_legacy_1_desc:0 "Natural talent for adapting diverse combat techniques and integrating intellectual analysis with physical execution, demonstrating early ability to modify standard jutsu based on tactical assessment and environmental factors."
+watari_legacy_2_name:1 "Intellectual Combat"
+watari_legacy_2_desc:0 "Exceptional application of intellectual analysis to combat situations, allowing development of personalized techniques that exploit specific opponent weaknesses and environmental advantages through calculated precision rather than brute force."
+watari_legacy_3_name:0 "Innovative Tactics"
+watari_legacy_3_desc:0 "Mastery of tactical innovation and combat problem-solving, enabling creation of entirely new techniques mid-battle and adaptation of existing jutsu to create unexpected advantages that confuse and overwhelm opponents."
+watari_legacy_4_name:0 "Elite Combat Scholar"
+watari_legacy_4_desc:0 "Advanced proficiency in intellectual combat arts including technique modification, strategic improvisation, and development of hybrid styles that combine multiple fighting disciplines into seamless, unpredictable combat forms."
+watari_legacy_5_name:1 "Perfect Combat Synthesis"
+watari_legacy_5_desc:0 "Perfect fusion of intellectual prowess and combat mastery enabling creation of entirely new fighting styles, instantaneous technique evolution during combat, and flawless integration of analytical thinking with physical execution."

@@ -1,0 +1,102 @@
+﻿#POTS Decisions
+l_english:
+  decision_convert_faith:0 "Convert to the Path of Chakra"
+decision_convert_faith_desc:0 "The Path of Chakra teaches the origins, history, and mastery of chakra energy. This spiritual discipline emphasizes that while individual effort is paramount, true potential is realized through generational planning—strategically cultivating bloodlines and inheritable traits to unlock greater power over time."
+decision_convert_faith_tooltip:0 "Convert to the Path of Chakra religion"
+decision_convert_faith_confirm:0 "Convert"
+
+decision_elemental_release:0 "Discover Elemental Nature"
+decision_elemental_release_desc:0 "Uncover the nature of the chakra energy flowing within you. All beings possess chakra, but their innate affinities for the five basic natures—Fire, Water, Wind, Earth, and Lightning—vary greatly. Discovering your primary affinity is the first step to mastering its corresponding techniques."
+decision_elemental_release_tooltip:0 "Discover your Natural Elemental Affinity"
+decision_elemental_release_confirm:0 "Discover"
+
+pots_house_decision.001.t:0 "Shinobi Clan Legacy"
+pots_house_decision.001.d:0 "Choose a legendary shinobi clan from which you claim descent."
+pots_house_decision.001.a:0 "Claim Uchiha lineage"
+pots_house_decision.001.b:0 "Claim Hyūga lineage"
+pots_house_decision.001.c:0 "Claim Senju lineage"
+pots_house_decision.001.e:0 "Claim Uzumaki lineage"
+pots_house_decision.001.f:0 "Claim Kaguya lineage"
+pots_house_decision.001.g:0 "Claim Fūma lineage" # More lore-accurate than "Spirit Bender"
+pots_house_decision.001.h:0 "Claim Aburame lineage"
+pots_house_decision.001.i:0 "Claim Yuki lineage"
+pots_house_decision.001.o:0 "Claim Kamizuru lineage" # More lore-accurate than "Kurotsuchi" which is a specific name
+pots_house_decision.001.u:0 "Remain unaffiliated"
+
+pots_house_decision.002.t:0 "Shinobi Clan Legacy"
+pots_house_decision.002.d:0 "Choose a legendary shinobi clan from which you claim descent."
+pots_house_decision.002.a:0 "Claim Nara lineage"
+pots_house_decision.002.b:0 "Claim Hōzuki lineage" # Guren is a person, not a clan
+pots_house_decision.002.c:0 "Claim Terumī lineage"
+pots_house_decision.002.e:0 "Claim Yamanaka lineage"
+pots_house_decision.002.f:0 "Claim Akimichi lineage"
+pots_house_decision.002.g:0 "Claim Inuzuka lineage"
+pots_house_decision.002.h:0 "Claim Fūma lineage" # Removed duplicate Hōzuki, added another clan
+pots_house_decision.002.i:0 "Claim Kurama lineage"
+pots_house_decision.002.o:0 "Claim Tsuchigumo lineage"
+pots_house_decision.002.u:0 "Remain unaffiliated"
+
+pots_house_decision.003.t:0 "Shinobi Clan Legacy"
+pots_house_decision.003.d:0 "Choose a legendary shinobi clan from which you claim descent."
+pots_house_decision.003.a:0 "Claim Kazekage lineage" # A title, but can work for a founding family
+pots_house_decision.003.b:0 "Claim Kamizuru lineage" # Moved here for better grouping
+pots_house_decision.003.c:0 "Claim Fūma lineage" # Moved from 001.g
+pots_house_decision.003.e:0 "Claim Hoshigaki lineage"
+pots_house_decision.003.f:0 "Claim Ryūdōin lineage"
+pots_house_decision.003.g:0 "Claim Yūhi lineage" # Corrected spelling from 'Yurushi'
+pots_house_decision.003.h:0 "Claim Hatake lineage"
+pots_house_decision.003.i:0 "Claim Ōtsutsuki lineage" # More lore-significant than 'Hirameki' or 'Yu'
+pots_house_decision.003.o:0 "Claim Sarutobi lineage" # Added a major clan
+pots_house_decision.003.u:0 "Remain unaffiliated"
+
+pots_house_decision.004.t:0 "Shinobi Clan Legacy"
+pots_house_decision.004.d:0 "Choose a legendary shinobi clan from which you claim descent."
+pots_house_decision.004.a:0 "Claim Daimon lineage"
+pots_house_decision.004.b:0 "Claim Ichinose lineage" # Corrected spelling
+pots_house_decision.004.c:0 "Claim Reiji lineage"
+pots_house_decision.004.e:0 "Claim Watari lineage"
+pots_house_decision.004.f:0 "Claim Shimura lineage"
+pots_house_decision.004.u:0 "Remain unaffiliated"
+
+decision_pots_house:0 "Shinobi Clan Legacy"
+decision_pots_house_desc:0 "Claim your heritage by choosing a legendary shinobi clan from which you descend. This legacy may grant you unique abilities and traits."
+decision_pots_house_tooltip:0 "Choose a shinobi clan lineage"
+decision_pots_house_confirm:0 "Claim Legacy"
+
+decision_pots_houseai:0 "Shinobi Clan Legacy"
+decision_pots_houseai_confirm:0 "Claim Legacy"
+
+decision_elemental_beasts:0 "Tailed Beast Affinity"
+decision_elemental_beasts_desc:0 "By studying ancient texts on the Tailed Beasts, you learn that each beast is said to bestow unique gifts upon its Jinchūriki. These can range from heightened perception to the ability to wield a specific Kekkei Genkai or elemental nature aligned with that beast's chakra."
+decision_elemental_beasts_tooltip:0 "Discover a potential affinity with a Tailed Beast's chakra nature"
+
+decision_ninja_level:0 "Establish a Shinobi Academy"
+decision_ninja_level_desc:0 "By founding and sponsoring a Shinobi Academy, you can train promising vassals and courtiers with chakra potential to the rank of Genin. A strong foundation of shinobi is crucial for the defense and operation of your realm."
+decision_ninja_level_tooltip:0 "Establish an Academy to train Genin"
+decision_ninja_level_confirm:0 "Found Academy"
+
+decision_train_reiatsu:0 "Pursue Spiritual Energy Training"
+decision_train_reiatsu_desc:0 "This path forsakes the traditional manipulation of chakra in favor of cultivating pure spiritual energy (Reiryoku). The resulting spiritual pressure (Reiatsu) is a different form of power, its potential and applications distinct from the ninja arts."
+decision_train_reiatsu_tooltip:0 "Begin training to use Spiritual Energy instead of Chakra"
+decision_train_reiatsu_confirm:0 "Begin Training"
+decision_train_reiatsu_info:0 "Reiatsu is the tangible force exerted by one's spiritual power. It can be used to empower physical strikes, sense other powerful beings, and overwhelm those with weaker spirit energy, sometimes causing paralysis or fear."
+
+decision_lab:0 "Construct a Chakra Research Laboratory"
+decision_lab_desc:0 "Commission the construction of an advanced laboratory dedicated to the study of chakra. This facility will enable you to conduct experiments, develop new jutsu, and deepen your understanding of chakra theory, which is essential for any shinobi seeking to surpass their limits."
+decision_lab_tooltip:0 "Build a facility for chakra research and jutsu development"
+decision_lab_confirm:0 "Construct"
+
+train_of_eyes:0 "Train Dōjutsu"
+train_of_eyes_desc:0 "Commence specialized training to awaken and develop the potential of your ocular powers, potentially unlocking a Kekkei Genkai such as the Sharingan, Byakugan, or another visual jutsu."
+train_of_eyes_tooltip:0 "Begin training to unlock visual prowess"
+train_of_eyes_confirm:0 "Begin Ocular Training"
+
+decision_hyuga_body_dev:0 "Undergo Jūken Training"
+decision_hyuga_body_dev_desc:0 "Commit to the Hyūga clan's sacred physical conditioning regimen. This rigorous training perfects the body for the Gentle Fist style, enhancing joint flexibility, bone density, and most importantly, the precise control of internal chakra flow. It is the path to mastering the Eight Trigrams Palms and achieving physical refinement."
+decision_hyuga_body_dev_tooltip:0 "Begin the Hyūga clan's physical and chakra control training"
+decision_hyuga_body_dev_confirm:0 "Begin Jūken Training"
+
+decision_senju_dev:0 "Commune with Natural Energy"
+decision_senju_dev_desc:0 "Embrace the Senju legacy by seeking harmony with nature. This meditative practice involves attuning your chakra to the energy of the natural world, enhancing your vitality, strengthening your life force, and deepening your connection to all living things. It is the first step toward sensing and potentially wielding Senjutsu."
+decision_senju_dev_tooltip:0 "Begin Senju spiritual and sensory training"
+decision_senju_dev_confirm:0 "Commence Communion"

@@ -1,0 +1,349 @@
+﻿l_english:
+
+perform_woodforest_target_interaction:0 "Mokuton Hijutsu: Jukai Kōtan"
+perform_woodforest_target_interaction_desc:0 "By using the Wood Release Secret Technique: Nativity of a World of Trees, the user creates a dense forest that emerges rapidly from the ground, trapping and ensnaring opponents within the wooden structures."
+
+perform_woodstyle_self_interaction:0 "Mokuton: Mokuryū no Jutsu"
+perform_woodstyle_self_interaction_desc:0 "By using Wood Release: Wood Dragon Technique, the user creates a massive dragon made of wood that can absorb an opponent's chakra on contact, making it an effective tool against targets with large chakra reserves."
+
+perform_heal_self_interaction:0 "Chiyu Ninjutsu: Nikutai Kassei"
+perform_heal_self_interaction_desc:0 "By utilizing Medical Ninjutsu: Body Activation Technique, the user accelerates the body's natural healing processes through precise chakra control, effectively closing wounds and restoring vitality."
+
+perform_firestyle_target_interaction:0 "Katon: Gōryūka no Jutsu"
+perform_firestyle_target_interaction_desc:0 "By performing Fire Release: Great Dragon Fire Technique, the user compresses and exhales a massive amount of chakra transformed into a dragon-shaped fireball that incinerates everything in its path."
+
+perform_lightningstyle_self_interaction:0 "Raiton: Chakra Mōdo"
+perform_lightningstyle_self_interaction_desc:0 "By activating Lightning Release: Chakra Mode, the user envelops their body in lightning-charged chakra, significantly enhancing their speed, reflexes, and physical striking power."
+
+perform_earthstyle_target_interaction:0 "Doton: Doryū Dōmu"
+perform_earthstyle_target_interaction_desc:0 "By employing Earth Release: Earth-Style Dome, the user creates a protective dome of earth around targets, with chakra-infused walls that automatically repair any damage inflicted upon them."
+
+perform_windstyle_target_interaction:0 "Fūton: Tatsu no Ōshigoto"
+perform_windstyle_target_interaction_desc:0 "By executing Wind Release: Dragon's Great Work, the user generates a massive tornado through precise chakra manipulation and fan movement, devastating large areas with powerful wind currents."
+
+perform_waterstyle_self_interaction:0 "Suiton: Kirigakure no Jutsu"
+perform_waterstyle_self_interaction_desc:0 "By using Water Release: Hidden Mist Technique, the user saturates the air with mist and controls its density with chakra, creating a thick fog that obscures vision and provides tactical advantage."
+# Mangekyō Dōjutsu
+perform_rasenamaterasu_target_interaction:0 "Shakuton: Kōrin Shippū Shikkoku no Ya"
+perform_rasenamaterasu_target_interaction_desc:0 "By combining Rasengan and Amaterasu, the user performs the Scorch Release: Twin Lotus Crimson Formation Black Arrow technique, creating a devastating projectile of black flames and scorching heat."
+
+perform_genjutsu_target_interaction:0 "Sharingan Genjutsu"
+perform_genjutsu_target_interaction_desc:0 "By utilizing the visual prowess of the Sharingan, the user can cast potent genjutsu that can overpower even skilled shinobi."
+
+perform_finalgenjutsu_target_interaction:0 "Mangekyō Sharingan Genjutsu"
+perform_finalgenjutsu_target_interaction_desc:0 "Using the enhanced power of the Mangekyō Sharingan, the user can temporarily dominate opponents' minds through overwhelming visual genjutsu."
+
+perform_amaterasu_interaction:0 "Amaterasu"
+perform_amaterasu_interaction_desc:0 "Summon the inextinguishable black flames of Amaterasu that burn anything they touch until completely consumed."
+
+perform_kotoamatsukami_interaction:0 "Kotoamatsukami"
+perform_kotoamatsukami_interaction_desc:0 "Employ the ultimate genjutsu to subtly manipulate the target's thoughts and actions without their awareness, making them believe it's their own will."
+
+perform_tsukuyomi_interaction:0 "Tsukuyomi"
+perform_tsukuyomi_interaction_desc:0 "Trap the target in an illusionary world where you control time and perception, subjecting them to mental torture that feels like days in mere moments."
+
+perform_susanoo_interaction:0 "Susano'o"
+perform_susanoo_interaction_desc:0 "Manifest the ethereal warrior Susano'o, gaining immense defensive and offensive capabilities at the cost of reduced mobility."
+
+perform_bigsusanoo_interaction:0 "Complete Body Susano'o"
+perform_bigsusanoo_interaction_desc:0 "Awaken the complete form of Susano'o, a colossal ethereal warrior with overwhelming power and protection."
+
+perform_kamui_self_interaction:0 "Kamui Intangibility"
+perform_kamui_self_interaction_desc:0 "Utilize Kamui to phase through physical attacks, making yourself intangible and granting significant defensive advantages."
+
+perform_kamui_target_interaction:0 "Kamui Teleportation"
+perform_kamui_target_interaction_desc:0 "Use Kamui to teleport targets or objects to another dimension, disrupting enemy formations and strategies."
+
+# Byakugan Dōjutsu
+perform_byakugan_self_interaction:0 "Hakkeshō Kaiten"
+perform_byakugan_self_interaction_desc:0 "Emit chakra from all tenketsu and spin rapidly, creating the Eight Trigrams Palms Rotation - an impenetrable defensive shield that repels all attacks."
+
+perform_byakugan_target_interaction:0 "Hakke Hyaku Nijūhasshō"
+perform_byakugan_target_interaction_desc:0 "Execute the Eight Trigrams One Hundred Twenty-Eight Palms technique, closing all chakra points in the opponent's pathway system and completely disabling their ability to use chakra."
+ # Tenseigan Dōjutsu
+perform_tenseigan_self_interaction:0 "Tenseigan Chakra Mode"
+perform_tenseigan_self_interaction_desc:0 "Activate the Tenseigan Chakra Mode, enveloping yourself in a brilliant green aura that dramatically enhances all physical capabilities and grants access to powerful Truth-Seeking Ball techniques."
+
+perform_tenseigan_target1_interaction:0 "Kinbō Tensei Baku"
+perform_tenseigan_target1_interaction_desc:0 "Using Tenseigan: Gold Wheel Reincarnation Explosion, create a massive golden chakra blade capable of slicing through any substance, including celestial bodies of immense size."
+
+perform_tenseigan_target2_interaction:0 "Kinrin Tensei Baku"
+perform_tenseigan_target2_interaction_desc:0 "Execute Tenseigan: Gold Wheel Reincarnation Explosion's ultimate form, generating overwhelming destructive power that can cleave the moon in half with a single strike."
+
+collect_byakugan_interaction:0 "Collect Byakugan Eyes"
+collect_byakugan_interaction_desc:0 "According to ancient legend, gathering enough pure-blooded Byakugan eyes may allow a descendant of Hamura Ōtsutsuki to awaken the mythical Tenseigan dōjutsu through a special ritual."
+
+awaken_tenseigan_interaction:0 "Awaken the Tenseigan"
+awaken_tenseigan_interaction_desc:0 "Perform the sacred ritual to awaken the legendary Tenseigan, transforming your Byakugan into the powerful ocular ability once wielded by the Ōtsutsuki clan."
+
+# Death Reasons
+interaction_category_dojutsu:0 "Dōjutsu Interactions"
+Dojutsu_Interaction_Desc:0 "Advanced Ocular Techniques"
+killed_for_power:0 "was sacrificed for power"
+tailedbeast_absorbed:0 "had their Tailed Beast extracted"
+tailedbeast_absorbed_killer:0 "[TARGET_CHARACTER.GetUIName] had their Tailed Beast extracted"
+absorbed_for_health:0 "was drained of life energy"
+stolen_sharingan_reason:0 "[TARGET_CHARACTER.GetUIName] was killed for their Sharingan"
+death_reaper_death_seal:0 "[TARGET_CHARACTER.GetUIName] fell to the Reaper Death Seal"
+killed_for_power_killer:0 "was sacrificed for power by [TARGET_CHARACTER.GetUIName]"
+absorbed_for_health_killer:0 "was drained of life energy by [TARGET_CHARACTER.GetUIName]"
+
+extract_bijuu_interaction:0 "Extract Tailed Beast"
+extract_bijuu_interaction_desc:0 "Remove the Tailed Beast from its jinchūriki and seal it into a temporary container for later use."
+
+seal_bijuu_interaction:0 "Seal Tailed Beast"
+seal_bijuu_interaction_desc:0 "Transfer a Tailed Beast from its container into a new human vessel, creating a jinchūriki."
+
+obtain_mangekyo_sharingan_interaction:0 "Obtain Mangekyō Sharingan"
+obtain_mangekyo_sharingan_interaction_desc:0 "Awaken the Mangekyō Sharingan through intense emotional trauma or by acquiring the eyes of another Uchiha."
+
+train_sharingan_level_one_interaction:0 "Train Sharingan"
+train_sharingan_level_one_interaction_desc:0 "Develop your Sharingan through intense training and combat experience."
+train_sharingan_level_two_interaction:0 "Train Sharingan - Two Tomoe"
+train_sharingan_level_two_interaction_desc:0 "Advance your Sharingan to the two-tomoe stage through continued training and emotional stress."
+train_sharingan_level_three_interaction:0 "Train Sharingan - Three Tomoe"
+train_sharingan_level_three_interaction_desc:0 "Achieve the three-tomoe Sharingan, reaching its mature form through intense experiences and mastery."
+ interaction_category_rinnegan:0 "Rinnegan Techniques"
+interaction_category_rinnegan_desc:0 "Rinnegan-related abilities and powers"
+
+interaction_category_mangekyo:0 "Mangekyō Sharingan Techniques"
+interaction_category_mangekyo_desc:0 "Mangekyō Sharingan-related abilities and powers"
+
+interaction_category_sharingan:0 "Dōjutsu Techniques"
+interaction_category_sharingan_desc:0 "Advanced ocular techniques and abilities"
+implant_eyes_interaction:0 "Implant Dōjutsu"
+
+# Steal foreign Sharingan Interaction + Events + Schemes
+steal_interaction:0 "Extract Eyes"
+steal_interaction_desc:0 "Attempt to remove and preserve these ocular abilities!"
+preserve_eyes_interaction:0 "Preserve Your Eyes"
+preserve_eyes_interaction_desc:0 "Safely extract and preserve your own eyes for potential future use."
+start_steal_eyes_interaction:0 "Acquire Their Eyes"
+start_steal_eyes_interaction_desc:0 "Seize the powerful dōjutsu possessed by this character."
+steal_eyes:0 "Acquire Eyes"
+steal_eyes_action:0 "Acquire the eyes of"
+STEAL_EYES_SUCCESS_DESC:0 "You will successfully acquire their ocular abilities."
+STEAL_EYES_DISCOVERY_DESC:0 "Your involvement in acquiring their eyes remains undetected."
+do_not_execute_steal_eyes_tooltip:0 "You will not attempt to acquire their eyes."
+steal_eyes_successful_roll_tt:0 "You will successfully acquire their ocular powers."
+scheme_remain_secret_roll_tt:0 "The scheme remains undiscovered."
+
+steal_sharingan_interaction:0 "Acquire Mangekyō Sharingan"
+steal_sharingan_interaction_desc:0 "I am more worthy of these divine eyes! After all, I share the same noble bloodline as this unworthy vessel."
+
+# Steal eyes Modifiers
+sharingan_theft.002.t:0 "I Will Claim These Divine Eyes!"
+sharingan_theft.002.d:0 "Though not born with these blessed ocular abilities, I shall make this power my own at any cost! Why should they alone wield such magnificence when I possess the same noble heritage? These eyes shall serve a greater purpose - this I vow."
+sharingan_theft.002.a:0 "Acquire newly awakened Sharingan"
+sharingan_theft.002.b:0 "Acquire two-tomoe Sharingan"
+sharingan_theft.002.c:0 "Acquire mature three-tomoe Sharingan"
+sharingan_theft.002.e:0 "Acquire Mangekyō Sharingan"
+sharingan_theft.002.f:0 "Acquire Eternal Mangekyō Sharingan"
+sharingan_theft.002.g:0 "Acquire Rinnegan"
+sharingan_theft.002.h:0 "Acquire Rinne Sharingan"
+sharingan_theft.002.i:0 "Acquire Byakugan"
+sharingan_theft.002.j:0 "Acquire Tenseigan"
+sharingan_theft.002.k:0 "Acquire Jōgan"
+sharingan_theft.002.l:0 "Acquire Forbidden Eyes"
+ 
+ interaction_category_rinnegan:0 "Rinnegan Techniques"
+interaction_category_rinnegan_desc:0 "Abilities and powers related to the Rinnegan"
+
+interaction_category_mangekyo:0 "Mangekyō Sharingan Techniques"
+interaction_category_mangekyo_desc:0 "Abilities and powers related to the Mangekyō Sharingan"
+
+interaction_category_sharingan:0 "Dōjutsu Techniques"
+interaction_category_sharingan_desc:0 "Advanced ocular techniques and abilities"
+implant_eyes_interaction:0 "Implant Dōjutsu"
+
+#Eye Acquisition Interactions
+steal_interaction:0 "Extract Eyes"
+steal_interaction_desc:0 "Attempt to remove and preserve these ocular abilities"
+preserve_eyes_interaction:0 "Preserve Your Eyes"
+preserve_eyes_interaction_desc:0 "Safely extract and preserve your own eyes for potential future use"
+start_steal_eyes_interaction:0 "Acquire Their Eyes"
+start_steal_eyes_interaction_desc:0 "Attempt to acquire the powerful dōjutsu possessed by this character"
+steal_eyes:0 "Acquire Eyes"
+steal_eyes_action:0 "Acquire the eyes of"
+STEAL_EYES_SUCCESS_DESC:0 "You successfully acquire their ocular abilities"
+STEAL_EYES_DISCOVERY_DESC:0 "Your involvement in acquiring their eyes remains undetected"
+do_not_execute_steal_eyes_tooltip:0 "You will not attempt to acquire their eyes"
+steal_eyes_successful_roll_tt:0 "You successfully acquire their ocular powers"
+scheme_remain_secret_roll_tt:0 "The scheme remains undiscovered"
+
+steal_sharingan_interaction:0 "Acquire Mangekyō Sharingan"
+steal_sharingan_interaction_desc:0 "Claim the Mangekyō Sharingan from one who possesses it"
+
+#Eye Acquisition Events
+sharingan_theft.002.t:0 "Acquisition of Divine Eyes"
+sharingan_theft.002.d:0 "These powerful ocular abilities shall be mine, regardless of the cost. Why should others wield such power when I can put it to better use? These eyes will serve a greater purpose."
+sharingan_theft.002.a:0 "Acquire newly awakened Sharingan"
+sharingan_theft.002.b:0 "Acquire two-tomoe Sharingan"
+sharingan_theft.002.c:0 "Acquire mature three-tomoe Sharingan"
+sharingan_theft.002.e:0 "Acquire Mangekyō Sharingan"
+sharingan_theft.002.f:0 "Acquire Eternal Mangekyō Sharingan"
+sharingan_theft.002.g:0 "Acquire Rinnegan"
+sharingan_theft.002.h:0 "Acquire Rinne Sharingan"
+sharingan_theft.002.i:0 "Acquire Byakugan"
+sharingan_theft.002.j:0 "Acquire Tenseigan"
+sharingan_theft.002.k:0 "Acquire Jōgan"
+sharingan_theft.002.l:0 "Acquire Forbidden Eyes"
+
+steal_eyes_outcome.0001.t:0 "Eye Extraction Procedure"
+steal_eyes_outcome.0002.d:0 "The operation proceeded as expected. Both the preparation and the medical procedure itself went according to plan. The target was properly subdued and prepared for the extraction. The prize now rests in my hands - a fresh pair of powerful eyes."
+steal_eyes_outcome.0001.a:0 "Process these eyes further"
+steal_eyes_outcome.0001.b:0 "Process these eyes further"
+steal_eyes_outcome.0001.c:0 "Acquire mature Sharingan"
+steal_eyes_outcome.0001.e:0 "Acquire Mangekyō Sharingan"
+steal_eyes_outcome.0001.f:0 "Acquire Eternal Sharingan"
+steal_eyes_outcome.0001.g:0 "Acquire Rinnegan"
+steal_eyes_outcome.0001.h:0 "Acquire Rinne Sharingan"
+steal_eyes_outcome.0001.i:0 "Acquire Byakugan"
+steal_eyes_outcome.0001.j:0 "Acquire Tenseigan"
+steal_eyes_outcome.0001.k:0 "Acquire Jōgan"
+steal_eyes_outcome.0001.l:0 "Acquire forbidden eyes"
+steal_eyes_outcome.0001.d:0 "The process of removing and preserving eyes belonging to a bloodline is complex and delicate. A single mistake could ruin the eyes completely. Extreme care and precision are required."
+steal_eyes_outcome.0002.a:0 "Begin the procedure"
+steal_eyes_outcome.0002.b:0 "Exercise patience"
+steal_eyes_outcome.0003.d:0 "Curses! I was so close! The sedation must have been inadequate. They awoke during the most critical phase of the extraction. Fortunately, I managed to remain undetected and the optical nerves were already severed. The operation remains a secret."
+steal_eyes_outcome.0003.a:0 "It's ruined!"
+
+#Ninja Rank Training Interactions
+train_ninja_level_one_interaction:0 "Train to Genin Rank"
+train_ninja_level_one_interaction_desc:0 "Undergo training to achieve the rank of Genin"
+train_ninja_level_two_interaction:0 "Train to Chūnin Rank"
+train_ninja_level_two_interaction_desc:0 "Undergo training and testing to achieve the rank of Chūnin"
+train_ninja_level_three_interaction:0 "Train to Jōnin Rank"
+train_ninja_level_three_interaction_desc:0 "Undergo advanced training to achieve the rank of Jōnin"
+train_ninja_level_four_interaction:0 "Train to Kage Level"
+train_ninja_level_four_interaction_desc:0 "Reach the pinnacle of shinobi prowess equivalent to a Kage"
+ 
+ninja_level.1.t:0 "Becoming a Genin"
+ninja_level.1.d:0 "Now that you have awakened your chakra, you begin training to become a Genin—the first official rank in the shinobi forces. This path requires mastering basic ninja techniques, chakra control, and fundamental combat skills. Every journey begins with a single step, and yours starts here."
+ninja_level.1.a:0 "Begin training to become a Genin"
+ninja_level.11.d:0 "After dedicated training in the shinobi arts, you have achieved the rank of Genin. You now possess the basic skills expected of a ninja: fundamental taijutsu, basic ninjutsu, and improved chakra control. This is but the foundation upon which greater power will be built."
+ninja_level.11.a:0 "I have become a Genin"
+
+ninja_level.2.t:0 "Advancing to Chūnin"
+ninja_level.2.d:0 "As a Genin, you have surpassed ordinary humans, but true shinobi mastery lies ahead. The rank of Chūnin represents a competent ninja capable of leading squads and executing complex missions. This is where promising shinobi separate from the merely adequate."
+ninja_level.2.a:0 "Begin training to become a Chūnin"
+ninja_level.22.d:0 "Through rigorous training and demonstrated competence, you have achieved the rank of Chūnin. You can now lead missions, command respect among your peers, and handle more dangerous assignments. Your journey toward true mastery continues."
+ninja_level.22.a:0 "I have become a Chūnin"
+
+ninja_level.3.t:0 "Ascending to Jōnin"
+ninja_level.3.d:0 "The rank of Jōnin represents the elite of the shinobi world. These are masters of multiple combat disciplines, capable of taking on S-rank missions and serving as village guardians. To reach this level requires exceptional talent, relentless training, and proven battlefield success."
+ninja_level.3.a:0 "Begin training to become a Jōnin"
+ninja_level.33.a:0 "I have become a Jōnin" 
+ ninja_level.33.d:0 "You have joined the ranks of the Jōnin—the elite guardians of the village. Your skills in ninjutsu, genjutsu, and taijutsu have reached exceptional levels, and you are capable of handling the most dangerous missions. This achievement represents years of dedication and places you among the most capable shinobi in the world."
+ninja_level.4.t:0 "Reaching Kage Level"
+ninja_level.4.d:0 "The title of Kage is reserved for the strongest shinobi in a village—those who have reached the absolute pinnacle of power and wisdom. Achieving this level means surpassing even the elite Jōnin and becoming capable of defending an entire village against existential threats. The path requires not just power, but leadership, strategic brilliance, and unwavering will."
+ninja_level.4.a:0 "Begin training to reach Kage level"
+ninja_level.44.d:0 "You have attained power and skill comparable to a Kage. Your name is now spoken with the same reverence as the legendary leaders of the Five Great Shinobi Countries. You stand as a pillar of strength, capable of protecting what matters most and shaping the future of the shinobi world."
+ninja_level.44.a:0 "I have reached Kage level"
+ninja_level.5.t:0 "Mentor Another Shinobi"
+ninja_level.5.d:0 "Share your hard-earned knowledge and skills with another, guiding them along the path you have walked. Recognize their potential and help them realize it, just as mentors once did for you."
+ninja_level.5.a:0 "Train them to Genin level"
+ninja_level.5.b:0 "Train them to Chūnin level"
+ninja_level.5.c:0 "Train them to Jōnin level"
+ninja_level.5.e:0 "Train them to Kage level"
+ninja_level.5.f:0 "On second thought..."
+ninja_level.6.t:0 "Strengthen the Shinobi Foundation"
+ninja_level.6.d:0 "A Shinobi Academy gathers and cultivates the potential of the realm, forging raw talent into capable Genin. These shinobi form the backbone of your village's future strength—your right hand and your shadows. The stronger they are, the more secure and powerful your realm will be."
+ninja_level.6.a:0 "It is time to bolster our ranks."
+ 
+
+
+ sharingan_level.1.t:0 "Awakening the Sharingan"
+sharingan_level.1.d:0 "You begin training to awaken the Uchiha clan's legendary dōjutsu. The Sharingan is said to grant the user enhanced perception, the ability to copy techniques, and see through deception. Historical records suggest intense emotional stress or life-threatening combat often triggers its initial awakening."
+sharingan_level.1.a:0 "Attempt to awaken the Sharingan"
+
+sharingan_level.11.d:0 "Through rigorous combat training that pushed you to the brink, you have successfully awakened the Sharingan. The world appears different now - movements are slower, details are sharper, and you can perceive chakra flow. Your training partners stare in awe at your crimson eyes with a single tomoe in each."
+sharingan_level.11.a:0 "The Sharingan has awakened"
+
+sharingan_level.2.t:0 "Developing the Sharingan"
+sharingan_level.2.d:0 "Your single-tomoe Sharingan provides enhanced perception, but historical texts describe the fully matured three-tomoe form. Continued training and intense experiences are required to develop the Sharingan further and unlock its complete capabilities."
+sharingan_level.2.a:0 "Train to develop the Sharingan"
+
+sharingan_level.22.d:0 "Your dedication to training has borne fruit. The Sharingan has developed another tomoe, now showing two in each eye. Your visual prowess has significantly increased - you can track faster movements and perceive finer chakra details. The path to full maturity continues."
+sharingan_level.22.a:0 "Two tomoe achieved"
+
+sharingan_level.3.t:0 "Mastering the Sharingan"
+sharingan_level.3.d:0 "Your two-tomoe Sharingan is powerful, but the legendary three-tomoe form awaits. This final stage of development will unlock the Sharingan's full potential, including predictive capabilities and the ability to copy most jutsu. Only through extreme challenges can this power be fully realized."
+sharingan_level.3.a:0 "Achieve the three-tomoe Sharingan"
+
+sharingan_level.33.d:0 "You have achieved the fully matured three-tomoe Sharingan. Time seems to slow before your eyes, you can predict movements before they happen, and complex jutsu become simple to analyze and replicate. This power comes with great responsibility - and the envy of those who witness its capabilities."
+sharingan_level.33.a:0 "Three-tomoe Sharingan mastered"
+
+ #Byakugan Level Interaction Events
+ byakugan_level.1.t:0 "Training Your Byakugan"
+byakugan_level.1.d:0 "Now that you have awakened your Hyūga heritage, you begin training to master the legendary Byakugan. These eyes grant nearly 360-degree vision, penetrate barriers, and allow you to see chakra pathways and tenketsu points with perfect clarity. Mastery of the Byakugan is essential for executing the Gentle Fist style and represents the pinnacle of Hyūga combat prowess."
+byakugan_level.1.a:0 "Begin Byakugan training"
+byakugan_level.11.d:0 "Through intense training and combat experience, you have fully awakened the Byakugan. Your vision now extends in nearly 360 degrees, you can see chakra networks clearly, and detect the most subtle movements. The world appears with unprecedented clarity - every muscle twitch, every chakra fluctuation, every potential threat is laid bare before your enhanced vision."
+byakugan_level.11.a:0 "The Byakugan has awakened"
+
+#Rinnegan Interactions
+chibaku_tensei_interaction:0 "Chibaku Tensei"
+chibaku_tensei_interaction_desc:0 "Create a massive gravitational center that pulls everything toward it, forming a planetary body"
+tengai_shinsei_interaction:0 "Tengai Shinsei"
+tengai_shinsei_interaction_desc:0 "Manipulate gravity to summon a meteor from the atmosphere"
+narakapath_interaction:0 "Jigokudō - Naraka Path"
+narakapath_interaction_desc:0 "Utilize the Naraka Path's abilities for interrogation and restoration"
+summon_gedo_mazo_interaction:0 "Kuchiyose: Gedō Mazō"
+summon_gedo_mazo_interaction_desc:0 "Summon the Demonic Statue of the Outer Path, the hollow vessel of the Ten-Tails"
+awaken_rinnegan_interaction:0 "Awaken the Rinnegan"
+awaken_rinnegan_interaction_desc:0 "Unlock the eyes of the Sage of Six Paths through the combination of Indra and Asura's chakra"
+create_ten_tails_interaction:0 "Revive the Ten-Tails"
+create_ten_tails_interaction_desc:0 "Combine all nine tailed beasts to resurrect the original divine tree"
+awaken_rinnesharingan_interaction:0 "Awaken the Rinne Sharingan"
+awaken_rinnesharingan_interaction_desc:0 "Achieve the ultimate ocular power by becoming the Ten-Tails' jinchūriki"
+search_the_beasts_interaction:0 "Search for Tailed Beasts"
+search_the_beasts_interaction_desc:0 "Begin the search for the nine Bijū and their jinchūriki"
+perform_rinneawaken_self_interaction:0 "Research Rinnegan Awakening"
+perform_rinneawaken_self_interaction_desc:0 "Experiment with Hashirama's cells to potentially awaken the Rinnegan"
+perform_rinneawaken2_self_interaction:0 "Attempt Rinnegan Awakening"
+perform_rinneawaken2_self_interaction_desc:0 "Make a final attempt to awaken the Rinnegan after extensive research"
+
+
+ dna_interaction: "Collect Genetic Sample"
+dna_interaction_desc: "Secretly obtain biological material for chakra and kekkei genkai research in your laboratory."
+
+integration_interaction: "Integrate Bloodline Limit"
+integration_interaction_desc: "Artificially awaken a dormant kekkei genkai or bloodline ability in a compatible subject through genetic integration."
+
+integration_interaction_release: "Integrate Chakra Nature Affinity"
+implant_eye_interaction: "Implant Dōjutsu"
+implant_eye_interaction_desc: "Surgically implant powerful ocular abilities into yourself or a family member."
+
+teach_interaction: "Open Chakra Pathways"
+teach_interaction_desc: "Manually awaken a child's chakra system when natural development has failed, allowing them to walk the path of a shinobi."
+
+ninja_academy_interaction: "Personal Shinobi Training"
+ninja_academy_interaction_desc: "Personally oversee and accelerate a student's ninja education and skill development."
+
+ninja_skillz_interaction: "Specialized Combat Training"
+ninja_skillz_interaction_desc: "Focus your training on specific areas of shinobi arts to master particular combat disciplines."
+
+ninja_skillz.1.t: "Advanced Skill Specialization"
+ninja_skillz.1.d: "The path of a shinobi requires constant refinement of diverse abilities. Stagnation leads to vulnerability; mastery demands perpetual growth across all combat disciplines."
+ninja_skillz.1.a: "Begin specialized training"
+ninja_skillz.11.d: "Your dedicated training has significantly enhanced your capabilities. Each discipline of the shinobi arts has been refined through relentless practice and real combat experience."
+ninja_skillz.11.a: "Training complete"
+
+implant_chakra_nature_simple_interaction: "Implant Basic Nature Transformation"
+implant_chakra_nature_simple_interaction_desc: "Artificially grant one of the five basic chakra nature affinities to a compatible recipient."
+
+implant_chakra_nature_sub_interaction: "Implant Advanced Nature Transformation"
+implant_chakra_nature_sub_interaction_desc: "Artificially grant advanced or kekkei genkai chakra nature abilities to a compatible recipient."
+
+medical_nin_interaction: "Pursue Medical Ninja Training"
+medical_nin_interaction_desc: "Utilize laboratory resources to study and master the art of medical ninjutsu and chakra-based healing techniques."
+
+perform_edo_tensei_interaction: "Perform Edo Tensei"
+perform_edo_tensei_interaction_desc: "Using advanced knowledge of fuinjutsu and spiritual energy, attempt to resurrect the deceased through the Impure World Reanimation technique."
+
+# Fuinjutsu Training
+train_seal_interaction_novice: "Basic Fuinjutsu Training"
+train_seal_interaction_basic: "Intermediate Fuinjutsu Training"
+train_seal_interaction_specialist: "Advanced Fuinjutsu Training"
+train_seal_interaction_master: "Fuinjutsu Mastery Training"
+train_seal_interaction_lives: "Extreme Fuinjutsu Application"

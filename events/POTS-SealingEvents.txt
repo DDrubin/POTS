@@ -1,0 +1,215 @@
+﻿namespace = SealingEvents
+
+SealingEvents.001 = {
+    type = character_event
+    title = SealingEvents.001.t
+    desc = SealingEvents.001.d
+    theme = martial
+    
+    right_portrait = {
+        character = scope:actor
+        animation = worry
+    }
+    left_portrait = {
+        character = scope:recipient
+        animation = worry
+    }
+
+    option = {
+        name = SealingEvents.001.a
+        trigger = {
+	    	scope:recipient = {
+				has_trait = one_tail
+	    	}
+        }
+		
+		scope:recipient = {
+			remove_trait = one_tail
+			death = {
+				killer = scope:actor
+				death_reason = tailedbeast_absorbed
+			}
+		}
+
+		scope:actor = {
+			add_trait = one_tail
+		}
+		
+    }
+	option = {
+        name = SealingEvents.001.b
+        trigger = {
+			
+	    	scope:recipient = {
+				has_trait = two_tail
+	    	}
+        }
+
+		scope:recipient = {
+			remove_trait = two_tail
+			death = {
+				killer = scope:actor
+				death_reason = tailedbeast_absorbed
+			}
+		}
+
+		scope:actor = {
+			add_trait = two_tail
+		}
+
+    }
+	option = {
+        name = SealingEvents.001.c
+        trigger = {
+			
+	    	scope:recipient = {
+				has_trait = three_tail
+	    	}
+        }
+		
+		scope:recipient = {
+			remove_trait = three_tail
+			death = {
+				killer = scope:actor
+				death_reason = tailedbeast_absorbed
+			}
+		}
+
+		scope:actor = {
+			add_trait = three_tail
+		}
+    }
+	option = {
+        name = SealingEvents.001.e
+        trigger = {
+			
+	    	scope:recipient = {
+				has_trait = four_tail
+	    	}
+        }
+		
+		scope:recipient = {
+			remove_trait = four_tail
+			death = {
+				killer = scope:actor
+				death_reason = tailedbeast_absorbed
+			}
+		}
+
+		scope:actor = {
+			add_trait = four_tail
+		}
+		
+    }
+	option = {
+        name = SealingEvents.001.f
+        trigger = {
+			
+	    	scope:recipient = {
+				has_trait = five_tail
+	    	}
+        }
+		
+		scope:recipient = {
+			remove_trait = five_tail
+			death = {
+				killer = scope:actor
+				death_reason = tailedbeast_absorbed
+			}
+		}
+
+		scope:actor = {
+			add_trait = five_tail
+		}
+		
+    }
+	option = {
+        name = SealingEvents.001.g
+        trigger = {
+			
+	    	scope:recipient = {
+				has_trait = six_tail
+	    	}
+        }
+		
+		scope:recipient = {
+			remove_trait = six_tail
+			death = {
+				killer = scope:actor
+				death_reason = tailedbeast_absorbed
+			}
+		}
+
+		scope:actor = {
+			add_trait = six_tail
+		}
+		
+    }
+	option = {
+        name = SealingEvents.001.h
+        trigger = {
+			
+	    	scope:recipient = {
+				has_trait = seven_tail
+	    	}
+        }
+		
+		scope:recipient = {
+			remove_trait = seven_tail
+			death = {
+				killer = scope:actor
+				death_reason = tailedbeast_absorbed
+			}
+		}
+
+		scope:actor = {
+			add_trait = seven_tail
+		}
+		
+    }
+	option = {
+        name = SealingEvents.001.i
+        trigger = {
+			
+	    	scope:recipient = {
+				has_trait = eight_tail
+	    	}
+        }
+		
+		scope:recipient = {
+			remove_trait = eight_tail
+			death = {
+				killer = scope:actor
+				death_reason = tailedbeast_absorbed
+			}
+		}
+
+		scope:actor = {
+			add_trait = eight_tail
+		}
+		
+    }
+	option = {
+        name = SealingEvents.001.j
+        trigger = {
+			
+	    	scope:recipient = {
+				has_trait = nine_tail
+	    	}
+        }
+		
+		scope:recipient = {
+			remove_trait = nine_tail
+			death = {
+				killer = scope:actor
+				death_reason = tailedbeast_absorbed
+			}
+		}
+
+		scope:actor = {
+			add_trait = nine_tail
+		}
+		
+    }
+}
+
